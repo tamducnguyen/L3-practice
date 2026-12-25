@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "step": "check",
+      "number": 1,
+      "errors": [
+        "Missing frontend section: Acceptance Criteria Assessment",
+        "Component Assessment: remove the Mock Similarity assessment column.",
+        "Component Assessment: incorrect appended columns"
+      ],
+      "notes": [
+        "Acceptance Criteria Assessment: no board found; manually verify source scope and explain exclusions."
+      ]
+    },
+    {
+      "step": "correct",
+      "attempt": 1,
+      "action": "Remove Mock Similarity in memory",
+      "tables": 1,
+      "changed_tables": 1,
+      "affected_rows": 1,
+      "candidate_sha256": "cde490b16edbe44aa7480e8911353e9db1dd15a1c642715e027fdcdd7ebd7ad8"
+    },
+    {
+      "step": "check",
+      "number": 2,
+      "errors": [
+        "Missing frontend section: Acceptance Criteria Assessment"
+      ],
+      "notes": [
+        "Acceptance Criteria Assessment: no board found; manually verify source scope and explain exclusions."
+      ]
+    }
+  ],
+  "status": "review_required",
+  "story": "US-OPP-999.1",
+  "source_sha256": "bc4fa184b7ec068cb646664662e9c09e9a1a594df65d3986a503066462b18152",
+  "source_unchanged": true,
+  "reason": "Correction limit reached"
+}

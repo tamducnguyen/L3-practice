@@ -1,0 +1,15 @@
+{
+  "events": [
+    {
+      "step": "check",
+      "number": 1,
+      "errors": [],
+      "notes": []
+    }
+  ],
+  "status": "clean",
+  "story": "US-OPP-006.2",
+  "source_sha256": "572df62441b18a01ee4b62c9fc70f79ca9aa9abdbf13c32e3413f2aa7996fb99",
+  "source_unchanged": true,
+  "reason": "No changes needed"
+}

@@ -1,0 +1,17 @@
+{
+  "events": [
+    {
+      "step": "check",
+      "number": 1,
+      "errors": [],
+      "notes": [
+        "Business Rule Assessment: no board found; manually verify source scope and explain exclusions."
+      ]
+    }
+  ],
+  "status": "review_required",
+  "story": "US-OPP-008.1",
+  "source_sha256": "4388f115339b960b0bea6c4b09f683f7d620374445db984837c2f9bcf7b0f5ca",
+  "source_unchanged": true,
+  "reason": "No supported automatic fix"
+}

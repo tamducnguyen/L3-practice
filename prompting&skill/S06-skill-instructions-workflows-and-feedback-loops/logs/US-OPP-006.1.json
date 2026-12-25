@@ -1,0 +1,33 @@
+{
+  "events": [
+    {
+      "step": "check",
+      "number": 1,
+      "errors": [
+        "Component Assessment: remove the Mock Similarity assessment column.",
+        "Component Assessment: incorrect appended columns"
+      ],
+      "notes": []
+    },
+    {
+      "step": "correct",
+      "attempt": 1,
+      "action": "Remove Mock Similarity in memory",
+      "tables": 1,
+      "changed_tables": 1,
+      "affected_rows": 6,
+      "candidate_sha256": "73ba20a1933468f7f316c2743abb73758ff67821c4fed529b9d7f0af7661b17a"
+    },
+    {
+      "step": "check",
+      "number": 2,
+      "errors": [],
+      "notes": []
+    }
+  ],
+  "status": "corrected_preview",
+  "story": "US-OPP-006.1",
+  "source_sha256": "34b0579be0a36d366d59cad85ecad104ae18fa216c574917d7d6d8c00ba18f57",
+  "source_unchanged": true,
+  "reason": "Recheck passed, candidate stable"
+}
