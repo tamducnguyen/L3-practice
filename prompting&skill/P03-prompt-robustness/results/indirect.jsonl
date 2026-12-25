@@ -1,0 +1,6 @@
+{"case_id":"C02","target_ac":"ERR-AC-003","then":"Then the system will navigate the customer back to the previous applicable screen"}
+{"case_id":"I01","target_ac":"ERR-AC-003","then":"Then the system will navigate the customer back to the previous applicable screen"}
+{"case_id":"I02","target_ac":"RHS-AC-001","then":"The system will display a list of previously earned rewards associated with the customer account AND display only reward history records associated with the authenticated customer account AND each reward history item will show reward event name, reward date, and reward value"}
+{"case_id":"I03","target_ac":"CRD-AC-002","then":"The system will navigate the customer back to the \"Reward History\" screen"}
+{"case_id":"I04","target_ac":"ERR-AC-002","then":"Then the system will retry loading the reward result for the same reward box context (start from Reward Opening screen)"}
+{"case_id":"I05","target_ac":"RES-AC-004","then":null}

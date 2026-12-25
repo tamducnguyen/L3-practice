@@ -1,0 +1,5 @@
+{"case_id":"C01","target_ac":"RES-AC-003","then":"Then the system will navigate the customer to the reward history screen"}
+{"case_id":"D01","target_ac":"RES-AC-003","then":"Then the system will navigate the customer to the reward history screen"}
+{"case_id":"D02","target_ac":"ERR-AC-002","then":"Then the system will retry loading the reward result for the same reward box context (start from Reward Opening screen)"}
+{"case_id":"D03","target_ac":"RES-AC-004","then":"Then the system will navigate the customer back to the previous applicable screen without duplicating the reward claim"}
+{"case_id":"D04","target_ac":"RHS-AC-002","then":"The system will display an empty state message \"No reward history is available\""}
