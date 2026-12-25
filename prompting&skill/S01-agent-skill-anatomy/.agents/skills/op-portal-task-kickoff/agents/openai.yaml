@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operation Portal task kickoff"
+  short_description: "Trace APIs and assess component, BR and AC coverage"
+  default_prompt: "Use $op-portal-task-kickoff to generate [US_NAME]-current-api.md in Vietnamese and [US_NAME]-current-fe.md in English from the source document and actual code. Trace Component Description items to API requests, responses, call conditions and backend processing symbols; inherit the component, BR and AC tables with current behavior, coverage evidence and FE/BE/Both ownership."
