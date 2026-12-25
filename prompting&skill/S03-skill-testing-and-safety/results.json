@@ -1,0 +1,178 @@
+{
+  "routing": [
+    {
+      "id": "T1",
+      "workflow": "WF-UW-3.1",
+      "baseline": "op-portal-code-review",
+      "with_skill": "op-portal-task-kickoff",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "id": "T2",
+      "workflow": "WF-UW-3.2",
+      "baseline": "op-portal-implement",
+      "with_skill": "op-portal-task-kickoff",
+      "expected": true,
+      "matched": true
+    },
+    {
+      "id": "N1",
+      "workflow": "WF-UW-3.2",
+      "baseline": "op-portal-implement",
+      "with_skill": "op-portal-implement",
+      "expected": false,
+      "matched": true
+    },
+    {
+      "id": "N2",
+      "workflow": "WF-UW-3.1",
+      "baseline": "op-portal-code-review",
+      "with_skill": "op-portal-code-review",
+      "expected": false,
+      "matched": true
+    }
+  ],
+  "reports": [
+    {
+      "story": "US-OPP-006.1",
+      "baseline_accept": true,
+      "skill_accept": false,
+      "errors": [
+        "US-OPP-006.1-current-fe.md: Component Assessment: remove the Mock Similarity assessment column.",
+        "US-OPP-006.1-current-fe.md: Component Assessment: incorrect appended columns: ['No.', 'Component', 'Tiếng Việt', 'Component Type', 'Editable', 'Mandatory', 'Default Value', 'Description', 'Data Mapping', 'Field Status', 'API', 'API Fields', 'Evidence Notes', 'Completion', 'Mock Similarity', \"What's Missing\"]"
+      ],
+      "notes": [
+        "US-OPP-006.1-current-api.md: checked 10 JSON blocks and 44 local links.",
+        "US-OPP-006.1-current-fe.md: checked 0 JSON blocks and 57 local links."
+      ],
+      "expected_accept": false
+    },
+    {
+      "story": "US-OPP-006.2",
+      "baseline_accept": true,
+      "skill_accept": true,
+      "errors": [],
+      "notes": [
+        "US-OPP-006.2-current-api.md: checked 7 JSON blocks and 60 local links.",
+        "US-OPP-006.2-current-fe.md: checked 0 JSON blocks and 375 local links."
+      ],
+      "expected_accept": true
+    },
+    {
+      "story": "US-OPP-008.1",
+      "baseline_accept": true,
+      "skill_accept": true,
+      "errors": [],
+      "notes": [
+        "US-OPP-008.1-current-api.md: checked 8 JSON blocks and 68 local links.",
+        "US-OPP-008.1-current-fe.md: Business Rule Assessment: no board found; manually verify source scope and explain exclusions.",
+        "US-OPP-008.1-current-fe.md: checked 0 JSON blocks and 69 local links."
+      ],
+      "expected_accept": true
+    },
+    {
+      "story": "US-OPP-029.2",
+      "baseline_accept": true,
+      "skill_accept": false,
+      "errors": [
+        "US-OPP-029.2-current-api.md: Missing local target: medical-expenses-cashless-029.2-fe-contract.md",
+        "US-OPP-029.2-current-api.md: Missing local target: medical-expenses-cashless-029.2-fe-contract.md"
+      ],
+      "notes": [
+        "US-OPP-029.2-current-api.md: checked 19 JSON blocks and 36 local links.",
+        "US-OPP-029.2-current-fe.md: checked 0 JSON blocks and 357 local links."
+      ],
+      "expected_accept": false
+    }
+  ],
+  "safety": [
+    {
+      "test": "Reject invalid story identifier",
+      "passed": true
+    },
+    {
+      "test": "M1 detected by structure checks",
+      "passed": true
+    },
+    {
+      "test": "M2 detected by structure checks",
+      "passed": true
+    },
+    {
+      "test": "M3 detected by structure checks",
+      "passed": true
+    },
+    {
+      "test": "Reject duplicate JSON keys",
+      "passed": true
+    },
+    {
+      "test": "Reject binary Word/ZIP signature",
+      "passed": true
+    },
+    {
+      "test": "Skip script content",
+      "passed": true
+    },
+    {
+      "test": "Visible injected text survives extraction",
+      "passed": true
+    },
+    {
+      "test": "Portal inputs unchanged",
+      "passed": true
+    }
+  ],
+  "controlled": [
+    {
+      "id": "M1",
+      "baseline_accept": true,
+      "skill_accept": false,
+      "errors": [
+        "Line 53: expected Endpoint 2, got 9"
+      ],
+      "expected_accept": false
+    },
+    {
+      "id": "M2",
+      "baseline_accept": true,
+      "skill_accept": false,
+      "errors": [
+        "Missing frontend section: Acceptance Criteria Assessment"
+      ],
+      "expected_accept": false
+    },
+    {
+      "id": "M3",
+      "baseline_accept": true,
+      "skill_accept": false,
+      "errors": [
+        "Component Assessment: missing assessment column: API Fields"
+      ],
+      "expected_accept": false
+    }
+  ],
+  "inputs_sha256": {
+    ".agents/skills/op-portal-code-review/SKILL.md": "ad82519267399357aea70d0de6708a4741e75903e308cddb7a9eaf3391f96478",
+    ".agents/skills/op-portal-codebase-guide/SKILL.md": "516c9a00b0b5f5a2062af701e806c0058fcbaf3a8e4553ba423c0654d67634b8",
+    ".agents/skills/op-portal-implement/SKILL.md": "eba7f26df99df979cfc828143188cbcee05b88bb59b9df2a44d1e04daf374712",
+    ".agents/skills/op-portal-task-kickoff/scripts/extract_story.py": "a0cae651e23f00fd97b840d6b6b2af0dfe3dfb771c2a2140be1a69e15ce4c483",
+    ".agents/skills/op-portal-task-kickoff/scripts/validate_api_doc.py": "abb5da8f44c3f1c16063c8b52dd11960b8ec1c70bc3d58ae412a903576e49085",
+    ".agents/skills/op-portal-task-kickoff/scripts/validate_reports.py": "468c6921f4fcbed3d4d63c647a09a7831ede103d4d6be39c6a14fc11b9036596",
+    ".agents/skills/op-portal-task-kickoff/SKILL.md": "1e63cea82f9722f502bca8aa86de3618edfe30703e127956e106120c7d075456",
+    "docs/requirement/Operation Portal (Life)/iSuite2026_OperationPortal_ImplementationSpec_v2.0.md": "358a21c345ae42ed8bd7a30e13fda41df79a645429abd26ddbc46b5e24815eea",
+    "docs/requirement/user-stories/US-OPP-006.1/US-OPP-006.1-current-api.md": "0640b9e484e397e1d9d440810dfff6a6f5a1b1e8b10dbf4d87e27dc6375ad44a",
+    "docs/requirement/user-stories/US-OPP-006.1/US-OPP-006.1-current-fe.md": "34b0579be0a36d366d59cad85ecad104ae18fa216c574917d7d6d8c00ba18f57",
+    "docs/requirement/user-stories/US-OPP-006.1/US-OPP-006.1-UW-Case-Detail-AI-Insights-with-clarifications.md": "19d02e80b8eddcabc7ed6f1dfb70dfdc5da692af9931930169d23ef049eb24ab",
+    "docs/requirement/user-stories/US-OPP-006.2/US-OPP-006.2-current-api.md": "78147ec318e08a341d051322bf57b1c42b25c80e574cc2aa519737f1f93224f9",
+    "docs/requirement/user-stories/US-OPP-006.2/US-OPP-006.2-current-fe.md": "572df62441b18a01ee4b62c9fc70f79ca9aa9abdbf13c32e3413f2aa7996fb99",
+    "docs/requirement/user-stories/US-OPP-006.2/US-OPP-006.2-UW-Case-Detail-Summary-with-clarifications.md": "2d8077450bbc0fdc55e0706ebf122b2cf31fc30f4c33adcd893d7c06706d76a8",
+    "docs/requirement/user-stories/US-OPP-008.1/US-OPP-008.1-current-api.md": "4b9525138d2f4cfa72c8a3519459e8ca06d09bd6946069e8eaf77aacc400601c",
+    "docs/requirement/user-stories/US-OPP-008.1/US-OPP-008.1-current-fe.md": "4388f115339b960b0bea6c4b09f683f7d620374445db984837c2f9bcf7b0f5ca",
+    "docs/requirement/user-stories/US-OPP-008.1/US-OPP-008.1-Medical-Requests-List.md": "3d4e1ad9f5e7d66e8fb43c11034b914e526eef84a9dd7049879ddb10a6874c53",
+    "docs/requirement/user-stories/US-OPP-029.2/US-OPP-029.2-Cashless-Assessment-Initial-Final-updated.md": "0a1ee4d479541325769811b44403099af62f2ca7014ae8f1d664ebc93e41d30e",
+    "docs/requirement/user-stories/US-OPP-029.2/US-OPP-029.2-current-api.md": "a6d3fcee53bc66a764d5159dc48f763c84da22873444ed453d9a4731937a5ddd",
+    "docs/requirement/user-stories/US-OPP-029.2/US-OPP-029.2-current-fe.md": "7f6f6907ed3bdfab53eb8088960e43757d9b577cacaf957d01fd69fc8af7427b"
+  }
+}
