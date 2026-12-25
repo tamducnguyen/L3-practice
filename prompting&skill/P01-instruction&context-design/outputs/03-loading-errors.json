@@ -1,0 +1,26 @@
+{
+  "story_id": "US-AXIS-020",
+  "criteria": [
+    {
+      "id": "ERR-AC-001",
+      "title": "Display reward loading failure message",
+      "given": "Given the customer is authenticated AND the reward opening flow is active",
+      "when": "When the system fails to connect to the reward system OR cannot retrieve reward data",
+      "then": "Then the system will display an error screen with title “Couldn’t load your reward” and an explanatory message and a primary action button labeled “Try again” and a secondary action button labeled “Go Back” AND the system still process mark the reward as claimed successfully in the backend"
+    },
+    {
+      "id": "ERR-AC-002",
+      "title": "Retry reward loading after failure",
+      "given": "Given the reward loading error screen is displayed AND the failed reward request can be retried",
+      "when": "When the customer selects “Try again”",
+      "then": "Then the system will retry loading the reward result for the same reward box context (start from Reward Opening screen)"
+    },
+    {
+      "id": "ERR-AC-003",
+      "title": "Go back after reward loading failure",
+      "given": "Given the reward loading error screen is displayed",
+      "when": "When the customer selects “Go Back”",
+      "then": "Then the system will navigate the customer back to the previous applicable screen"
+    }
+  ]
+}

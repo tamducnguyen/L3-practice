@@ -1,0 +1,19 @@
+{
+  "story_id": "US-AXIS-020",
+  "criteria": [
+    {
+      "id": "CRD-AC-001",
+      "title": "Display Already Claimed screen for previously collected reward",
+      "given": "Reward that has already been collected",
+      "when": "The customer selects a earned rewards item in Reward History screen",
+      "then": "The system will display the title “Already Claimed” and message “You’ve already collected this reward.” and Already Claimed rewards"
+    },
+    {
+      "id": "CRD-AC-002",
+      "title": "Go back from Already Claimed screen",
+      "given": "Given the Already Claimed screen is displayed",
+      "when": "The customer selects “Go Back”",
+      "then": "The system will navigate the customer back to the \"Reward History\" screen"
+    }
+  ]
+}

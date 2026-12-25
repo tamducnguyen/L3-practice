@@ -1,0 +1,19 @@
+{
+  "story_id": "US-AXIS-020",
+  "criteria": [
+    {
+      "id": "RHS-AC-001",
+      "title": "Display reward history records",
+      "given": "The customer is authenticated AND has reward history records",
+      "when": "The customer selects “View My Rewards” OR the customer selects “Go Back” in Claimed reward detail screen",
+      "then": "The system will display a list of previously earned rewards associated with the customer account AND display only reward history records associated with the authenticated customer account AND each reward history item will show reward event name, reward date, and reward value"
+    },
+    {
+      "id": "RHS-AC-002",
+      "title": "Display empty state when no reward history exists",
+      "given": "The customer is authenticated and has no reward history records",
+      "when": "The customer selects “View My Rewards” OR the customer selects “Go Back” in Claimed reward detail screen",
+      "then": "The system will display an empty state message \"No reward history is available\""
+    }
+  ]
+}

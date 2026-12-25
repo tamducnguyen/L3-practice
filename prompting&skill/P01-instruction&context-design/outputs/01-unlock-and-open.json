@@ -1,0 +1,26 @@
+{
+  "story_id": "US-AXIS-020",
+  "criteria": [
+    {
+      "id": "RNS-AC-001",
+      "title": "Display reward box unlock notification after milestone completion",
+      "given": "The customer is authenticated AND a configured milestone condition is fulfilled for the customer account",
+      "when": "The system successfully processes the milestone completion",
+      "then": "The system will display a reward box unlock notification on the top of the screen containing indicating that the milestone is completed and that the customer has unlocked a reward AND the notification will be displayed within 5 seconds after milestone completion is successfully processed AND the notification is dismissed when the customer performs an upward swipe gesture on the notification banner and remains visible for at least 10 seconds if not interacted with"
+    },
+    {
+      "id": "RNS-AC-002",
+      "title": "Show notification content and Open action",
+      "given": "The reward box unlock notification is available",
+      "when": "The notification is displayed to the customer",
+      "then": "The notification will show a reward icon, milestone completion text, reward unlock message, and an \"Open\" button AND when the customer selects the “Open” button the system will navigate the customer to the reward opening flow"
+    },
+    {
+      "id": "ROS-AC-001",
+      "title": "Display reward opening animation screen",
+      "given": "The customer has selected the “Open” action for an available reward box",
+      "when": "The system loads the reward box opening experience",
+      "then": "The system will display an opening screen with a reward box visual, loading text “Opening...”, and supporting text “Get ready for your reward!” AND the opening animation will not delay the reward display by more than 5 seconds AND the system will show a visual loading indicator below the loading message"
+    }
+  ]
+}

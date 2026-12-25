@@ -1,0 +1,25 @@
+const assert = require('node:assert/strict')
+const fs = require('node:fs')
+const path = require('node:path')
+const Ajv = require('ajv')
+const ajv = new Ajv({ allErrors: true })
+const validate = ajv.compile(require('./schema.json'))
+const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8')
+const files = fs.readdirSync(path.join(__dirname, 'outputs')).filter(f => f.endsWith('.json')).sort()
+assert.equal(files.length, 5)
+const ids = new Set()
+
+for (const file of files) {
+  const result = JSON.parse(read('outputs/' + file))
+  if (!validate(result)) throw new Error(file + ' ' + ajv.errorsText(validate.errors))
+  const [header, ...rows] = read('inputs/' + file.replace(/\.json$/, '.txt')).trimEnd().split(/\r?\n/)
+  assert.equal(header, 'AC Code | Acceptance Criteria | Given | When | Then')
+  assert.equal(result.criteria.length, rows.length, file)
+  result.criteria.forEach(({ id, title, given, when, then }, i) => {
+    assert.deepEqual([id, title, given, when, then], rows[i].split(' | '), file + ' row ' + (i + 1))
+    assert.ok(!ids.has(id), 'Duplicate ' + id)
+    ids.add(id)
+  })
+  console.log('PASS', file, rows.length, 'criteria')
+}
+assert.equal(ids.size, 14)

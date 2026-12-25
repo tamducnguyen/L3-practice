@@ -1,0 +1,3 @@
+AC Code | Acceptance Criteria | Given | When | Then
+CRD-AC-001 | Display Already Claimed screen for previously collected reward | Reward that has already been collected | The customer selects a earned rewards item in Reward History screen | The system will display the title “Already Claimed” and message “You’ve already collected this reward.” and Already Claimed rewards
+CRD-AC-002 | Go back from Already Claimed screen | Given the Already Claimed screen is displayed | The customer selects “Go Back” | The system will navigate the customer back to the "Reward History" screen
