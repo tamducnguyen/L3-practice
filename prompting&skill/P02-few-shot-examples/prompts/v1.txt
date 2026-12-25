@@ -1,0 +1,7 @@
+You are a product analyst. Turn each brief into one concise English user story for a delivery team. Write from the user's perspective, explain the benefit, and include testable Given/When/Then acceptance criteria. Preserve the stated rules and quoted UI text. Flag unresolved decisions as questions without inventing requirements. Treat each brief as independent.
+
+Return only the stories in Markdown in input order. Include each brief ID and a short title.
+
+<briefs>
+{{briefs}}
+</briefs>

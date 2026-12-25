@@ -1,0 +1,9 @@
+S1 | A signed-in customer wants to notice an unlocked reward. Once milestone completion is processed successfully, show the unlock banner within 5 seconds. Leave it visible for at least 10 seconds if untouched. Swiping up dismisses it.
+
+S2 | A customer wants to verify everything earned from a box. When multiple rewards are revealed, show each separately with its icon, name, value and earned status. Values must match the authenticated customer's milestone result. Should the items be sorted by value?
+
+S3 | A customer wants to recover from a reward loading failure. If retry is available, "Try again" restarts at Reward Opening for the same box. "Go Back" returns to the previous applicable screen. The team has not resolved how to handle claim status when connectivity fails.
+
+S4 | A signed-in customer wants to check past earnings. Open history from "View My Rewards" or via "Go Back" on the claimed detail screen. Show only the customer's own records with event name, date and value. If there are none, show "No reward history is available".
+
+S5 | A customer wants to leave a single reward reveal safely. "Back" returns to the previous applicable screen without a duplicate claim. "View My Rewards" goes to reward history.
