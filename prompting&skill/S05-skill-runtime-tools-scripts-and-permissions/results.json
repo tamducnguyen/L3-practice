@@ -1,0 +1,48 @@
+{
+  "passed": [
+    "Default preview writes nothing",
+    "Invalid path rejected",
+    "Stale preview rejected",
+    "Save creates only a review copy",
+    "CRLF, Unicode, quoted instruction and unrelated prose preserved",
+    "Existing review copy protected",
+    "Uneven table rejected without writing",
+    "Duplicate legacy header rejected without writing",
+    "Ambiguous section rejected without writing",
+    "Escaped pipe rejected without writing",
+    "Oversize input rejected without writing",
+    "Clean input produces no copy",
+    "US-OPP-006.1 preview and structural checks",
+    "US-OPP-006.1 unchanged on disk",
+    "US-OPP-006.2 preview and structural checks",
+    "US-OPP-006.2 unchanged on disk"
+  ],
+  "portal": [
+    {
+      "preview": {
+        "status": "preview",
+        "source": "US-OPP-006.1-current-fe.md",
+        "destination": "US-OPP-006.1-current-fe-review.md",
+        "sha256": "34b0579be0a36d366d59cad85ecad104ae18fa216c574917d7d6d8c00ba18f57",
+        "tables": 1,
+        "changed_tables": 1,
+        "affected_rows": 6
+      },
+      "before_errors": 2,
+      "after_errors": 0
+    },
+    {
+      "preview": {
+        "status": "unchanged",
+        "source": "US-OPP-006.2-current-fe.md",
+        "destination": null,
+        "sha256": "572df62441b18a01ee4b62c9fc70f79ca9aa9abdbf13c32e3413f2aa7996fb99",
+        "tables": 2,
+        "changed_tables": 0,
+        "affected_rows": 0
+      },
+      "before_errors": 0,
+      "after_errors": 0
+    }
+  ]
+}
