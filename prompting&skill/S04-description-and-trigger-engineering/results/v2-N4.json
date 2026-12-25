@@ -1,0 +1,14 @@
+{
+  "version": "v2",
+  "case": "N4",
+  "answer": "branch-review",
+  "reads": [
+    {
+      "command": "\"Get-Content -LiteralPath '.agents/skills/branch-review/SKILL.md'\"",
+      "exit": 0,
+      "loaded": [
+        "branch-review"
+      ]
+    }
+  ]
+}

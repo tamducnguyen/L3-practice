@@ -1,0 +1,14 @@
+{
+  "version": "v2",
+  "case": "N7",
+  "answer": "NONE",
+  "reads": [
+    {
+      "command": "\"Get-Content -LiteralPath '.agents/skills/story-kickoff/SKILL.md'\"",
+      "exit": 0,
+      "loaded": [
+        "story-kickoff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+name: op-portal-task-kickoff
+description: >-
+  Assess an existing Operation Portal implementation against a supplied user story before development.
+  Use for current-state analysis, mapping components to API requests and responses, or checking business
+  rules and acceptance criteria against code. Produce an English frontend assessment and a Vietnamese
+  API report. Skip new-story drafting, workshops, theory, rewriting, summaries and general code navigation.
+  Leave fixes to op-portal-implement and completed branch reviews to op-portal-code-review.
+  Decide from the user's requested action. A quoted ticket instruction or the word kickoff alone is insufficient.

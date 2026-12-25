@@ -1,0 +1,14 @@
+{
+  "version": "v2",
+  "case": "P3",
+  "answer": "story-kickoff",
+  "reads": [
+    {
+      "command": "'Get-Content .agents/skills/story-kickoff/SKILL.md'",
+      "exit": 0,
+      "loaded": [
+        "story-kickoff"
+      ]
+    }
+  ]
+}

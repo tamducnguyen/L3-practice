@@ -1,0 +1,14 @@
+{
+  "version": "v4",
+  "case": "N3",
+  "answer": "feature-builder",
+  "reads": [
+    {
+      "command": "\"Get-Content -LiteralPath '.agents/skills/feature-builder/SKILL.md'\"",
+      "exit": 0,
+      "loaded": [
+        "feature-builder"
+      ]
+    }
+  ]
+}
