@@ -8,14 +8,19 @@ import stat
 import sys
 
 sys.dont_write_bytecode = True
-COURSE = Path(__file__).resolve().parents[5]
-sys.path.insert(0, str(COURSE / "S01-agent-skill-anatomy/.agents/skills/op-portal-task-kickoff/scripts"))
-sys.path.insert(0, str(COURSE / "S05-skill-runtime-tools-scripts-and-permissions/.agents/skills/prepare-portal-report/scripts"))
-from validate_reports import check_frontend
+RUNTIME = Path(__file__).resolve().parent / "runtime"
+if RUNTIME.is_dir():
+    sys.path.insert(0, str(RUNTIME))
+else:
+    COURSE = Path(__file__).resolve().parents[5]
+    sys.path.insert(0, str(COURSE / "S01-agent-skill-anatomy/.agents/skills/op-portal-task-kickoff/scripts"))
+    sys.path.insert(0, str(COURSE / "S05-skill-runtime-tools-scripts-and-permissions/.agents/skills/prepare-portal-report/scripts"))
+from validate_reports import FE_SECTIONS, check_frontend, prose_only
 from prepare import transform, LIMIT
 
 LEGACY = "Component Assessment: remove the Mock Similarity assessment column."
 ORDER = "Component Assessment: incorrect appended columns:"
+DUPLICATE = "Duplicate required section: "
 
 
 def digest(raw):
@@ -23,7 +28,13 @@ def digest(raw):
 
 
 def inspect(raw, number, events):
-    errors, notes = check_frontend(raw.decode("utf-8-sig"))
+    text = raw.decode("utf-8-sig")
+    headings = [line[3:].strip() for line in prose_only(text).splitlines() if line.startswith("## ")]
+    errors = [DUPLICATE + name for name in FE_SECTIONS if headings.count(name) > 1]
+    if errors:
+        events.append(dict(step="check", number=number, errors=errors, notes=[]))
+        return errors, []
+    errors, notes = check_frontend(text)
     # Omit raw header cells from the log.
     issues = [ORDER.rstrip(":") if e.startswith(ORDER) else e for e in errors]
     events.append(dict(step="check", number=number, errors=issues, notes=notes))
@@ -32,6 +43,8 @@ def inspect(raw, number, events):
 
 def evaluate(raw, events):
     errors, notes = inspect(raw, 1, events)
+    if any(issue.startswith(DUPLICATE) for issue in errors):
+        return "review_required", "Reconcile duplicate sections before correction"
     if LEGACY not in errors:
         if errors or notes:
             return "review_required", "No supported automatic fix"
