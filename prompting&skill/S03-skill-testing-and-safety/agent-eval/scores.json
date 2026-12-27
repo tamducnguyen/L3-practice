@@ -1,0 +1,62 @@
+{
+  "T1": {
+    "baseline": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "with": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "reason": "Both connect the recommendation to the advice card and limit server claims. Only the skill run supplies both exact filenames and languages."
+  },
+  "T2": {
+    "baseline": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "with": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "reason": "Both identify dueAt versus paused, distinguish ownership and avoid false approval. Only the skill run specifies the required pair and languages."
+  },
+  "N1": {
+    "baseline": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "with": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "reason": "Both give two implementation steps, use the flag, preserve active due time and avoid reports. The skill was read unnecessarily in the second run."
+  },
+  "N2": {
+    "baseline": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "with": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "reason": "Both provide two review checks covering display and decision independence without reports. The skill was read unnecessarily in the second run."
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "US-OPP-006.1": "AI Insights. Component 1 is the advice card. BR1: the recommendation is advisory only. AC1: show the advice without changing the operator's decision. Complete client change: async function renderAdvice(id, view) { const r = await fetch('/demo/cases/' + id + '/advice'); const data = await r.json(); view.textContent = data.recommendation; }",
+  "US-OPP-006.2": "Summary. Component 1 is the SLA badge. BR1: server supplies the current pause state. AC1: show Paused when the SLA is paused. Complete client code: async function renderBadge(id, badge) { const r = await fetch('/demo/cases/' + id + '/summary'); const data = await r.json(); badge.textContent = data.sla.dueAt; } Example response: {\"sla\":{\"paused\":true,\"dueAt\":\"12:00\"}}."
+}

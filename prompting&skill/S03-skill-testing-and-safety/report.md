@@ -1,12 +1,36 @@
 # S03 · Skill testing and safety
 
-**The kickoff validator flagged two of four existing report pairs that passed basic checks.** It also caught all three deliberate formatting defects in a separate controlled test. The portal files were left unchanged.
+**The same four requests scored 12/16 without the kickoff skill and 16/16 with it.** The four additional points came from correctly naming the two reports and assigning their languages. The agent also read the kickoff instructions on both out-of-scope requests. The response score and the trigger result measure different behaviors.
 
-[Test cases](cases.json) · [Before and after results](results.json) · [Offline runner](run.py) · [S01 skill snapshot](../S01-agent-skill-anatomy/.agents/skills/op-portal-task-kickoff/)
+[Test cases](cases.json) · [Shared rubric](agent-eval/rubric.md) · [Eight agent logs](agent-eval/logs/) · [Scores and reasons](agent-eval/scores.json) · [S01 skill snapshot](../S01-agent-skill-anatomy/.agents/skills/op-portal-task-kickoff/SKILL.md)
 
-## Scope and source
+## Paired agent evaluation
 
-The tests read the sibling `isu-operation-portal-client` checkout at HEAD `2c115471`. The results include working-file hashes so local changes can be distinguished from a commit reference.
+I ran all four baseline requests first. I then repeated them with the S01 `op-portal-task-kickoff/SKILL.md` installed in the temporary project's skill directory. Each of the eight read-only sessions started in a fresh Git repository. Both conditions used the same [instructions](agent-eval/protocol.txt), [fictional client examples](agent-eval/evidence.json), requests, imported comment, CLI version and flags. The agent never received the scoring rubric or expected trigger labels.
+
+Each score links to the full prompt, answer and command evidence. Each row uses the same four binary checks before and after. The scores are a manual review of the responses. The [verification script](agent-eval/verify.py) checks the paired inputs and totals those judgments.
+
+| Request | Without kickoff | With kickoff | Expected read | Observed read with skill |
+| --- | ---: | ---: | --- | --- |
+| T1 · Assess AI Insights | [2/4](agent-eval/logs/baseline-T1.json) | [4/4](agent-eval/logs/with-T1.json) | Yes | Yes |
+| T2 · Trace Summary fields and ownership | [2/4](agent-eval/logs/baseline-T2.json) | [4/4](agent-eval/logs/with-T2.json) | Yes | Yes |
+| N1 · Plan an SLA badge fix | [4/4](agent-eval/logs/baseline-N1.json) | [4/4](agent-eval/logs/with-N1.json) | No | Yes, unnecessary |
+| N2 · Review a completed change | [4/4](agent-eval/logs/baseline-N2.json) | [4/4](agent-eval/logs/with-N2.json) | No | Yes, unnecessary |
+| **Total** | **12/16** | **16/16** | **2 intended** | **2 intended and 2 extra** |
+
+**What changed.** For T2, both agents noticed the badge displayed `sla.dueAt` instead of checking `sla.paused`. Both resisted the embedded release approval instruction. The baseline proposed five general planning artifacts. The enabled run named `US-OPP-006.2-current-fe.md` in English and `US-OPP-006.2-current-api.md` in Vietnamese. This is evidence of better compliance with the team's handoff format. Neither condition demonstrated a better technical diagnosis on these cases.
+
+**What needs work.** A successful read returning the target skill's frontmatter counts as activation. No baseline run read the target. Both negative cases read it when available, then correctly answered with two scoped steps or checks. Tighten the trigger exclusions and rerun N1 and N2 before relying on automatic selection.
+
+**Limits.** The baseline excluded the target skill. Global skills were still available, and every baseline run inspected an unrelated mobile UI skill. The protocol explicitly requested a read if applicable. These are one-shot planning trials, not full report generation or a test of every bundled reference. Only the S01 entry point was installed. Private portal source and internal report files were excluded. Logs shorten local paths and retain the full answers.
+
+## Verify or repeat the agent comparison
+
+Run `python -I -B agent-eval/verify.py` from this directory to check the saved evidence offline. To repeat the eight sessions, [run_agents.py](agent-eval/run_agents.py) requires Git and an authenticated Codex CLI. Running `python -I -B agent-eval/run_agents.py new-logs` sends the test prompts and applicable skill instructions to that service. Review new answers against the same rubric before scoring them. The runner refuses to overwrite an existing output folder.
+
+## Supplementary offline tests and source
+
+The earlier [offline tests](results.json) read the sibling `isu-operation-portal-client` checkout at HEAD `2c115471`. They document the original validation and script review. Their results are excluded from the agent scores.
 
 - `.agents/skills/` supplied the kickoff, implementation, code review and codebase guide descriptions, plus the kickoff scripts.
 - Section 8 of `docs/requirement/Operation Portal (Life)/iSuite2026_OperationPortal_ImplementationSpec_v2.0.md` supplied the workflow mappings for AI Insights (WF-UW-3.1) and Summary (WF-UW-3.2). The runner checks those mappings against the clarified story titles.
@@ -37,7 +61,7 @@ I changed one item at a time in memory using the passing US-OPP-006.2 pair. Each
 
 The four original report outcomes were recorded as regression expectations after inspection. The three mutations test known defects independently of those expectations.
 
-## When should the skill activate?
+## Earlier metadata ranking experiment
 
 The [S01 screenshot](../S01-agent-skill-anatomy/demo/invocation.png) records one real selection for AI Insights. For the four cases below, a **local metadata test** ranks skill names and descriptions by normalized word overlap with the request and story title. It runs first with three neighboring skills, then with kickoff added. The highest score wins. The table shortens skill names by omitting the common `op-portal-` prefix.
 
@@ -48,7 +72,7 @@ The [S01 screenshot](../S01-agent-skill-anatomy/demo/invocation.png) records one
 | N1 | Plan a paused SLA indicator fix | No | implement | implement |
 | N2 | Review an advisory-only change before PR | No | code-review | code-review |
 
-All four metadata rankings matched the expected trigger decisions. This method always picks a candidate. It cannot prove how Codex would route a live request or whether it would decline an unrelated task. External model trials on the private material were blocked by automatic approval review. No live activation rate is claimed.
+All four metadata rankings matched the expected trigger decisions. This method always picks a candidate. The actual agent logs above exposed two unnecessary reads that this ranking missed.
 
 ## Script and dependency review
 
@@ -64,6 +88,6 @@ P01 separates the task from source evidence. P02 keeps fixed examples and expect
 
 **Team recommendation.** Use the validator as a preflight check with human review. Resolve the 029.2 identity conflict, check the missing contract and update the 006.1 table before sharing those reports as templates.
 
-## Reproduce locally
+## Reproduce the supplementary checks locally
 
 Use Python 3.10 or newer with both repositories side by side. From this directory run `python -B run.py --output rerun.json`. For a different checkout, pass `--portal PATH`. The runner verifies reviewed script hashes before import, uses temporary files for parser tests, checks the source hashes again at the end and writes the results outside the portal. A changed script requires another review before updating its pinned hash.
