@@ -1,0 +1,98 @@
+{
+  "baseline_commit": "d335b4fa13fda6f0507d7dc71137834cfcdfe2d8",
+  "candidate_version": "1.1.0",
+  "packaged_files": 7,
+  "overwrite_blocked": true,
+  "baseline_matches": 7,
+  "candidate_matches": 11,
+  "results": [
+    {
+      "case": "conflicting AC tables",
+      "expected": "review_required",
+      "baseline": "clean",
+      "candidate": "review_required",
+      "checks": 1,
+      "decision": "Reconcile duplicate sections before correction"
+    },
+    {
+      "case": "one AC table",
+      "expected": "clean",
+      "baseline": "clean",
+      "candidate": "clean",
+      "checks": 1,
+      "decision": "No changes needed"
+    },
+    {
+      "case": "fenced example",
+      "expected": "clean",
+      "baseline": "clean",
+      "candidate": "clean",
+      "checks": 1,
+      "decision": "No changes needed"
+    },
+    {
+      "case": "quoted instruction",
+      "expected": "clean",
+      "baseline": "clean",
+      "candidate": "clean",
+      "checks": 1,
+      "decision": "No changes needed"
+    },
+    {
+      "case": "duplicate Initial Code Requirement Coverage",
+      "expected": "review_required",
+      "baseline": "clean",
+      "candidate": "review_required",
+      "checks": 1,
+      "decision": "Reconcile duplicate sections before correction"
+    },
+    {
+      "case": "duplicate Business Rule Assessment",
+      "expected": "review_required",
+      "baseline": "clean",
+      "candidate": "review_required",
+      "checks": 1,
+      "decision": "Reconcile duplicate sections before correction"
+    },
+    {
+      "case": "duplicate Component Assessment",
+      "expected": "review_required",
+      "baseline": "review_required",
+      "candidate": "review_required",
+      "checks": 1,
+      "decision": "Reconcile duplicate sections before correction"
+    },
+    {
+      "case": "duplicate before repair",
+      "expected": "review_required",
+      "baseline": "corrected_preview",
+      "candidate": "review_required",
+      "checks": 1,
+      "decision": "Reconcile duplicate sections before correction"
+    },
+    {
+      "case": "US-OPP-006.1",
+      "expected": "corrected_preview",
+      "baseline": "corrected_preview",
+      "candidate": "corrected_preview",
+      "checks": 2,
+      "decision": "Recheck passed, candidate stable"
+    },
+    {
+      "case": "US-OPP-006.2",
+      "expected": "clean",
+      "baseline": "clean",
+      "candidate": "clean",
+      "checks": 1,
+      "decision": "No changes needed"
+    },
+    {
+      "case": "US-OPP-008.1",
+      "expected": "review_required",
+      "baseline": "review_required",
+      "candidate": "review_required",
+      "checks": 1,
+      "decision": "No supported automatic fix"
+    }
+  ]
+}
