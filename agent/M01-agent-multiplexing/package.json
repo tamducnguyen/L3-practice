@@ -1,0 +1,8 @@
+{
+  "name": "m01-parallel-audits",
+  "private": true,
+  "scripts": {
+    "audit": "node audit.cjs",
+    "test": "node --test recovery.test.cjs budgets.test.cjs audit.test.cjs"
+  }
+}

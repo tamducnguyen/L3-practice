@@ -1,0 +1,36 @@
+{
+  "base": "e28e82c31a521d3987f66df88c2a58203972eae6",
+  "integrationBranch": "m01/integration",
+  "sessions": [
+    {
+      "session": "/root/m01_recovery",
+      "branch": "m01/recovery",
+      "worktree": "recovery",
+      "context": "fork_turns=none",
+      "startUTC": "2026-12-31T07:08:20.1405830Z",
+      "endUTC": "2026-12-31T07:09:11.3835748Z",
+      "commit": "82b317135480259ef57eff1531d48787c05e3103",
+      "merge": "74c7c39c443c63f8606914d82458463852479605",
+      "testsPassed": 13,
+      "files": [
+        "agent/M01-agent-multiplexing/recovery.cjs",
+        "agent/M01-agent-multiplexing/recovery.test.cjs"
+      ]
+    },
+    {
+      "session": "/root/m01_budgets",
+      "branch": "m01/budgets",
+      "worktree": "budgets",
+      "context": "fork_turns=none",
+      "startUTC": "2026-12-31T07:08:27.1257030Z",
+      "endUTC": "2026-12-31T07:09:26.8331636Z",
+      "commit": "ce9961c43b879cab1e5311584bb088d1f5ee5d03",
+      "merge": "68c6412a80e1b77d6f16faf82b9fe20baf97ffbd",
+      "testsPassed": 4,
+      "files": [
+        "agent/M01-agent-multiplexing/budgets.cjs",
+        "agent/M01-agent-multiplexing/budgets.test.cjs"
+      ]
+    }
+  ]
+}
