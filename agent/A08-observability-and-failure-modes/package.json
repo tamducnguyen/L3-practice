@@ -1,0 +1,11 @@
+{
+  "name": "a08-observability",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node observe.js",
+    "test": "node --test monitor.test.js",
+    "regression": "node regression.js",
+    "gate": "node gate.js"
+  }
+}

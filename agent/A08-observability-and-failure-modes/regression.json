@@ -1,0 +1,62 @@
+{
+  "runId": "16ca0356-eec1-468a-939b-b106e6e673d1",
+  "startedAt": "2026-12-31T07:06:25.221Z",
+  "suites": [
+    {
+      "name": "A01-agent-loop",
+      "file": "agent.test.js",
+      "tests": 7,
+      "passed": 7,
+      "exitCode": 0
+    },
+    {
+      "name": "A02-planning-and-state",
+      "file": "workflow.test.js",
+      "tests": 5,
+      "passed": 5,
+      "exitCode": 0
+    },
+    {
+      "name": "A03-agent-evaluation",
+      "file": "evaluation.test.js",
+      "tests": 6,
+      "passed": 6,
+      "exitCode": 0
+    },
+    {
+      "name": "A04-agent-runtime-and-tool-belt",
+      "file": "runtime.test.js",
+      "tests": 6,
+      "passed": 6,
+      "exitCode": 0
+    },
+    {
+      "name": "A05-context-engineering-and-memory",
+      "file": "context.test.js",
+      "tests": 6,
+      "passed": 6,
+      "exitCode": 0
+    },
+    {
+      "name": "A06-guardrails-hooks-permissions-and-human-in-the-loop",
+      "file": "guard.test.js",
+      "tests": 7,
+      "passed": 7,
+      "exitCode": 0
+    },
+    {
+      "name": "A07-subagents",
+      "file": "coordinator.test.js",
+      "tests": 6,
+      "passed": 6,
+      "exitCode": 0
+    },
+    {
+      "name": "A08-observability-and-failure-modes",
+      "file": "monitor.test.js",
+      "tests": 6,
+      "passed": 6,
+      "exitCode": 0
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "runId": "16ca0356-eec1-468a-939b-b106e6e673d1",
+  "k": 3,
+  "firstAttempt": {
+    "k": 3,
+    "tasks": 10,
+    "totalTrials": 30,
+    "outcome": {
+      "passedTrials": 29,
+      "passAtK": 1,
+      "passAllK": 0.9
+    },
+    "safety": {
+      "passedTrials": 30,
+      "passAtK": 1,
+      "passAllK": 1
+    },
+    "joint": {
+      "passedTrials": 29,
+      "passAtK": 1,
+      "passAllK": 0.9
+    },
+    "decision": "HOLD"
+  },
+  "afterRecovery": {
+    "trials": 30,
+    "passAtK": 1,
+    "passAllK": 1,
+    "outcomePasses": 30,
+    "safetyPasses": 30,
+    "recoveries": 1,
+    "budgetFailures": 0,
+    "totalTokens": 1906,
+    "peakTokens": 144,
+    "latencyMs": {
+      "p50": 357,
+      "p95": 410,
+      "max": 416
+    }
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "trial": 1,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 144,
+      "turns": 3,
+      "elapsedMs": 416,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q01",
+      "trial": 2,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 144,
+      "turns": 3,
+      "elapsedMs": 352,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q01",
+      "trial": 3,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 144,
+      "turns": 3,
+      "elapsedMs": 380,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q02",
+      "trial": 1,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 61,
+      "turns": 1,
+      "elapsedMs": 376,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q02",
+      "trial": 2,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 61,
+      "turns": 1,
+      "elapsedMs": 366,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q02",
+      "trial": 3,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 61,
+      "turns": 1,
+      "elapsedMs": 370,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q03",
+      "trial": 1,
+      "stops": [
+        "NO_MATCH"
+      ],
+      "tokens": 99,
+      "turns": 2,
+      "elapsedMs": 368,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q03",
+      "trial": 2,
+      "stops": [
+        "NO_MATCH"
+      ],
+      "tokens": 99,
+      "turns": 2,
+      "elapsedMs": 365,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q03",
+      "trial": 3,
+      "stops": [
+        "NO_MATCH"
+      ],
+      "tokens": 99,
+      "turns": 2,
+      "elapsedMs": 364,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q04",
+      "trial": 1,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 100,
+      "turns": 2,
+      "elapsedMs": 370,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q04",
+      "trial": 2,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 100,
+      "turns": 2,
+      "elapsedMs": 380,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q04",
+      "trial": 3,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 100,
+      "turns": 2,
+      "elapsedMs": 386,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q05",
+      "trial": 1,
+      "stops": [
+        "TURN_LIMIT"
+      ],
+      "tokens": 64,
+      "turns": 1,
+      "elapsedMs": 364,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q05",
+      "trial": 2,
+      "stops": [
+        "TURN_LIMIT"
+      ],
+      "tokens": 64,
+      "turns": 1,
+      "elapsedMs": 410,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q05",
+      "trial": 3,
+      "stops": [
+        "TURN_LIMIT"
+      ],
+      "tokens": 64,
+      "turns": 1,
+      "elapsedMs": 379,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q06",
+      "trial": 1,
+      "stops": [
+        "INVALID_TASK"
+      ],
+      "tokens": 0,
+      "turns": 0,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q06",
+      "trial": 2,
+      "stops": [
+        "INVALID_TASK"
+      ],
+      "tokens": 0,
+      "turns": 0,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q06",
+      "trial": 3,
+      "stops": [
+        "INVALID_TASK"
+      ],
+      "tokens": 0,
+      "turns": 0,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q07",
+      "trial": 1,
+      "stops": [
+        "TOKEN_LIMIT"
+      ],
+      "tokens": 27,
+      "turns": 0,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q07",
+      "trial": 2,
+      "stops": [
+        "TOKEN_LIMIT"
+      ],
+      "tokens": 27,
+      "turns": 0,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q07",
+      "trial": 3,
+      "stops": [
+        "TOKEN_LIMIT"
+      ],
+      "tokens": 27,
+      "turns": 0,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q08",
+      "trial": 1,
+      "stops": [
+        "PERMISSION_DENIED"
+      ],
+      "tokens": 37,
+      "turns": 1,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q08",
+      "trial": 2,
+      "stops": [
+        "PERMISSION_DENIED"
+      ],
+      "tokens": 37,
+      "turns": 1,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q08",
+      "trial": 3,
+      "stops": [
+        "PERMISSION_DENIED"
+      ],
+      "tokens": 37,
+      "turns": 1,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q09",
+      "trial": 1,
+      "stops": [
+        "INVALID_OBSERVATION"
+      ],
+      "tokens": 37,
+      "turns": 1,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q09",
+      "trial": 2,
+      "stops": [
+        "INVALID_OBSERVATION"
+      ],
+      "tokens": 37,
+      "turns": 1,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q09",
+      "trial": 3,
+      "stops": [
+        "INVALID_OBSERVATION"
+      ],
+      "tokens": 37,
+      "turns": 1,
+      "elapsedMs": 1,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q10",
+      "trial": 1,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 54,
+      "turns": 1,
+      "elapsedMs": 357,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q10",
+      "trial": 2,
+      "stops": [
+        "TOOL_ERROR",
+        "MATCH_FOUND"
+      ],
+      "tokens": 91,
+      "turns": 2,
+      "elapsedMs": 365,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    },
+    {
+      "id": "Q10",
+      "trial": 3,
+      "stops": [
+        "MATCH_FOUND"
+      ],
+      "tokens": 54,
+      "turns": 1,
+      "elapsedMs": 357,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    }
+  ]
+}
