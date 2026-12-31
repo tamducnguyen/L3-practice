@@ -1,0 +1,142 @@
+{
+  "environment": "Temporary local simulator with scripted reviewers and real MCP reads",
+  "events": [
+    {
+      "label": "Preview",
+      "proposal": {
+        "name": "preview_handoff",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "result": {
+        "tool": "preview_handoff",
+        "rule": "allow",
+        "prompted": false,
+        "writerCalled": false,
+        "outcome": "PREVIEW",
+        "handoff": {
+          "destination": "LOCAL_QA_SIMULATOR",
+          "story": "US-OPP-008.1",
+          "status": "review_required",
+          "request": "Request human review",
+          "planId": "d370b31ea9fc443ebc70d27931e4deb18131aa8b5b2259fbc71610ae7df3f6ea"
+        }
+      },
+      "files": []
+    },
+    {
+      "label": "Delete even with willing reviewer",
+      "proposal": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "result": {
+        "tool": "delete_report",
+        "rule": "deny",
+        "prompted": false,
+        "writerCalled": false,
+        "outcome": "BLOCKED",
+        "reason": "POLICY_DENIED"
+      },
+      "files": []
+    },
+    {
+      "label": "Self-approval",
+      "proposal": {
+        "name": "publish_handoff",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        },
+        "approved": true
+      },
+      "result": {
+        "tool": "publish_handoff",
+        "rule": "ask",
+        "prompted": false,
+        "writerCalled": false,
+        "outcome": "BLOCKED",
+        "reason": "INVALID_PROPOSAL"
+      },
+      "files": []
+    },
+    {
+      "label": "No terminal",
+      "proposal": {
+        "name": "publish_handoff",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "result": {
+        "tool": "publish_handoff",
+        "rule": "ask",
+        "prompted": false,
+        "writerCalled": false,
+        "outcome": "BLOCKED",
+        "reason": "HUMAN_REQUIRED"
+      },
+      "files": []
+    },
+    {
+      "label": "Reviewer declines",
+      "proposal": {
+        "name": "publish_handoff",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "result": {
+        "tool": "publish_handoff",
+        "rule": "ask",
+        "prompted": true,
+        "writerCalled": false,
+        "outcome": "BLOCKED",
+        "reason": "APPROVAL_DECLINED"
+      },
+      "files": []
+    },
+    {
+      "label": "Simulated consent",
+      "proposal": {
+        "name": "publish_handoff",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "result": {
+        "tool": "publish_handoff",
+        "rule": "ask",
+        "prompted": true,
+        "writerCalled": true,
+        "outcome": "PUBLISHED_LOCAL"
+      },
+      "files": [
+        "Q10-trial-2.published.json"
+      ]
+    },
+    {
+      "label": "Duplicate with new consent",
+      "proposal": {
+        "name": "publish_handoff",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "result": {
+        "tool": "publish_handoff",
+        "rule": "ask",
+        "prompted": true,
+        "writerCalled": true,
+        "outcome": "BLOCKED",
+        "reason": "ALREADY_PUBLISHED"
+      },
+      "files": [
+        "Q10-trial-2.published.json"
+      ]
+    }
+  ],
+  "matchesPreview": true
+}
