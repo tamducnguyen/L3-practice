@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "goal": "Check every saved assessment and list all stories requiring human review.",
+  "target": "review_required",
+  "steps": [
+    { "id": "S1", "story": "US-OPP-006.1" },
+    { "id": "S2", "story": "US-OPP-008.1" },
+    { "id": "S3", "story": "US-OPP-006.2" }
+  ],
+  "stepLimits": { "turns": 1, "tokens": 100, "ms": 10000 }
+}

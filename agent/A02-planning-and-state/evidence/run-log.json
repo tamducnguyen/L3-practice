@@ -1,0 +1,118 @@
+{
+  "first": [
+    {
+      "pid": 12992,
+      "event": "loaded",
+      "completed": [],
+      "next": "S1"
+    },
+    {
+      "pid": 12992,
+      "event": "attempt",
+      "step": "S1",
+      "action": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "stop": "NO_MATCH",
+      "turns": 1,
+      "tokens": 55
+    },
+    {
+      "pid": 12992,
+      "event": "checkpoint",
+      "step": "S1",
+      "status": "corrected_preview",
+      "next": "S2",
+      "checksum": "941dc06f808bf696034f6a685a75b1961e4cf6d6e0568d3cd6f11cc4e8997516"
+    },
+    {
+      "pid": 12992,
+      "event": "attempt",
+      "step": "S2",
+      "action": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "stop": "MATCH_FOUND",
+      "turns": 1,
+      "tokens": 54
+    },
+    {
+      "pid": 12992,
+      "event": "checkpoint",
+      "step": "S2",
+      "status": "review_required",
+      "next": "S3",
+      "checksum": "1954a8fa1bd83cba4bb7a1825bcfa2ba789cf24078aba0e1210d7f38d492d6ff"
+    }
+  ],
+  "interruption": {
+    "requested": "SIGTERM",
+    "exitCode": null,
+    "signal": "SIGTERM"
+  },
+  "resumed": [
+    {
+      "pid": 14992,
+      "event": "loaded",
+      "completed": [
+        "S1",
+        "S2"
+      ],
+      "next": "S3"
+    },
+    {
+      "pid": 14992,
+      "event": "attempt",
+      "step": "S3",
+      "action": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "stop": "NO_MATCH",
+      "turns": 1,
+      "tokens": 53
+    },
+    {
+      "pid": 14992,
+      "event": "checkpoint",
+      "step": "S3",
+      "status": "clean",
+      "next": null,
+      "checksum": "bd2611b29c358ef8fd1a1387dce329fdab08a7842bb80099383ab77a8e6fe48c"
+    },
+    {
+      "pid": 14992,
+      "event": "complete",
+      "reviewQueue": [
+        "US-OPP-008.1"
+      ]
+    }
+  ],
+  "replay": [
+    {
+      "pid": 16860,
+      "event": "loaded",
+      "completed": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next": null
+    },
+    {
+      "pid": 16860,
+      "event": "complete",
+      "reviewQueue": [
+        "US-OPP-008.1"
+      ]
+    }
+  ]
+}

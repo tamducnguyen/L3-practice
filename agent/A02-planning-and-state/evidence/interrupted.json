@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "planHash": "47e1e48fe7c4113bafff3a5aec67f840fb275b2efebe7876caaca57e77b3a7ba",
+  "goal": "Check every saved assessment and list all stories requiring human review.",
+  "done": [
+    {
+      "id": "S1",
+      "story": "US-OPP-006.1",
+      "status": "corrected_preview"
+    },
+    {
+      "id": "S2",
+      "story": "US-OPP-008.1",
+      "status": "review_required"
+    }
+  ],
+  "next": "S3",
+  "reviewQueue": [
+    "US-OPP-008.1"
+  ],
+  "checksum": "1954a8fa1bd83cba4bb7a1825bcfa2ba789cf24078aba0e1210d7f38d492d6ff"
+}
