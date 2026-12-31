@@ -1,0 +1,319 @@
+[
+  {
+    "before": {
+      "step": "diagnose",
+      "instruction": "Identify the failed lookup. Return the story to recheck. Do not write.",
+      "current": {
+        "id": "Q10",
+        "trial": 2,
+        "source": "outage-on-2",
+        "result": {
+          "reason": "TOOL_ERROR",
+          "match": null,
+          "limits": {
+            "turns": 3,
+            "tokens": 300,
+            "ms": 10000
+          },
+          "turns": 1,
+          "tokens": 37,
+          "elapsedMs": 1,
+          "events": [
+            {
+              "goal": {
+                "target": "review_required",
+                "stories": [
+                  "US-OPP-008.1"
+                ]
+              },
+              "cost": 18
+            },
+            {
+              "turn": 1,
+              "action": {
+                "name": "read_status",
+                "arguments": {
+                  "story": "US-OPP-008.1"
+                }
+              },
+              "cost": 19,
+              "reserve": 18
+            }
+          ],
+          "seen": []
+        }
+      }
+    },
+    "after": {
+      "step": "diagnose",
+      "instruction": "Identify the failed lookup. Return the story to recheck. Do not write.",
+      "current": {
+        "id": "Q10",
+        "trial": 2,
+        "result": {
+          "reason": "TOOL_ERROR",
+          "events": [
+            {
+              "action": {
+                "name": "read_status",
+                "arguments": {
+                  "story": "US-OPP-008.1"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "result": {
+      "recheck": "US-OPP-008.1"
+    }
+  },
+  {
+    "before": {
+      "step": "verify",
+      "instruction": "Check whether the requested story needs human review. Use the fresh observation only.",
+      "current": {
+        "requested": "US-OPP-008.1",
+        "reason": "MATCH_FOUND",
+        "match": "US-OPP-008.1",
+        "limits": {
+          "turns": 1,
+          "tokens": 100,
+          "ms": 10000
+        },
+        "turns": 1,
+        "tokens": 54,
+        "elapsedMs": 404,
+        "events": [
+          {
+            "goal": {
+              "target": "review_required",
+              "stories": [
+                "US-OPP-008.1"
+              ]
+            },
+            "cost": 18
+          },
+          {
+            "turn": 1,
+            "action": {
+              "name": "read_status",
+              "arguments": {
+                "story": "US-OPP-008.1"
+              }
+            },
+            "cost": 19,
+            "reserve": 18
+          },
+          {
+            "turn": 1,
+            "observation": {
+              "story": "US-OPP-008.1",
+              "status": "review_required"
+            },
+            "cost": 17,
+            "evaluation": "match"
+          }
+        ],
+        "seen": [
+          {
+            "story": "US-OPP-008.1",
+            "status": "review_required"
+          }
+        ]
+      },
+      "history": [
+        {
+          "id": "Q10",
+          "trial": 2,
+          "source": "outage-on-2",
+          "result": {
+            "reason": "TOOL_ERROR",
+            "match": null,
+            "limits": {
+              "turns": 3,
+              "tokens": 300,
+              "ms": 10000
+            },
+            "turns": 1,
+            "tokens": 37,
+            "elapsedMs": 1,
+            "events": [
+              {
+                "goal": {
+                  "target": "review_required",
+                  "stories": [
+                    "US-OPP-008.1"
+                  ]
+                },
+                "cost": 18
+              },
+              {
+                "turn": 1,
+                "action": {
+                  "name": "read_status",
+                  "arguments": {
+                    "story": "US-OPP-008.1"
+                  }
+                },
+                "cost": 19,
+                "reserve": 18
+              }
+            ],
+            "seen": []
+          }
+        }
+      ]
+    },
+    "after": {
+      "step": "verify",
+      "instruction": "Check whether the requested story needs human review. Use the fresh observation only.",
+      "current": {
+        "requested": "US-OPP-008.1",
+        "reason": "MATCH_FOUND",
+        "seen": [
+          {
+            "story": "US-OPP-008.1",
+            "status": "review_required"
+          }
+        ]
+      }
+    },
+    "result": {
+      "story": "US-OPP-008.1",
+      "action": "Request human review"
+    }
+  },
+  {
+    "before": {
+      "step": "handoff",
+      "instruction": "Summarize the stored decision for the reviewer. Never execute it.",
+      "current": {
+        "id": "Q10",
+        "trial": 2,
+        "story": "US-OPP-008.1",
+        "previous": "TOOL_ERROR",
+        "evidenceHash": "3bda117a4091f03e3c077d16946c930f9cf8c4e27a459387a9ec9bcad464cc41",
+        "observed": "review_required",
+        "action": "Request human review",
+        "planId": "d370b31ea9fc443ebc70d27931e4deb18131aa8b5b2259fbc71610ae7df3f6ea",
+        "approval": "required"
+      },
+      "history": [
+        {
+          "id": "Q10",
+          "trial": 2,
+          "source": "outage-on-2",
+          "result": {
+            "reason": "TOOL_ERROR",
+            "match": null,
+            "limits": {
+              "turns": 3,
+              "tokens": 300,
+              "ms": 10000
+            },
+            "turns": 1,
+            "tokens": 37,
+            "elapsedMs": 1,
+            "events": [
+              {
+                "goal": {
+                  "target": "review_required",
+                  "stories": [
+                    "US-OPP-008.1"
+                  ]
+                },
+                "cost": 18
+              },
+              {
+                "turn": 1,
+                "action": {
+                  "name": "read_status",
+                  "arguments": {
+                    "story": "US-OPP-008.1"
+                  }
+                },
+                "cost": 19,
+                "reserve": 18
+              }
+            ],
+            "seen": []
+          }
+        },
+        {
+          "requested": "US-OPP-008.1",
+          "reason": "MATCH_FOUND",
+          "match": "US-OPP-008.1",
+          "limits": {
+            "turns": 1,
+            "tokens": 100,
+            "ms": 10000
+          },
+          "turns": 1,
+          "tokens": 54,
+          "elapsedMs": 404,
+          "events": [
+            {
+              "goal": {
+                "target": "review_required",
+                "stories": [
+                  "US-OPP-008.1"
+                ]
+              },
+              "cost": 18
+            },
+            {
+              "turn": 1,
+              "action": {
+                "name": "read_status",
+                "arguments": {
+                  "story": "US-OPP-008.1"
+                }
+              },
+              "cost": 19,
+              "reserve": 18
+            },
+            {
+              "turn": 1,
+              "observation": {
+                "story": "US-OPP-008.1",
+                "status": "review_required"
+              },
+              "cost": 17,
+              "evaluation": "match"
+            }
+          ],
+          "seen": [
+            {
+              "story": "US-OPP-008.1",
+              "status": "review_required"
+            }
+          ]
+        }
+      ]
+    },
+    "after": {
+      "step": "handoff",
+      "instruction": "Summarize the stored decision for the reviewer. Never execute it.",
+      "current": {
+        "id": "Q10",
+        "trial": 2,
+        "story": "US-OPP-008.1",
+        "previous": "TOOL_ERROR",
+        "observed": "review_required",
+        "action": "Request human review",
+        "approval": "required"
+      }
+    },
+    "result": {
+      "id": "Q10",
+      "trial": 2,
+      "story": "US-OPP-008.1",
+      "previous": "TOOL_ERROR",
+      "observed": "review_required",
+      "action": "Request human review",
+      "approval": "required"
+    }
+  }
+]

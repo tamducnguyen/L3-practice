@@ -1,0 +1,11 @@
+{
+  "name": "a05-context-and-memory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node measure.js",
+    "resume": "node resume.js",
+    "test": "node --test context.test.js"
+  }
+}

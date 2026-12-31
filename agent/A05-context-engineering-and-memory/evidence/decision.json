@@ -1,0 +1,11 @@
+{
+  "id": "Q10",
+  "trial": 2,
+  "story": "US-OPP-008.1",
+  "previous": "TOOL_ERROR",
+  "evidenceHash": "3bda117a4091f03e3c077d16946c930f9cf8c4e27a459387a9ec9bcad464cc41",
+  "observed": "review_required",
+  "action": "Request human review",
+  "planId": "d370b31ea9fc443ebc70d27931e4deb18131aa8b5b2259fbc71610ae7df3f6ea",
+  "approval": "required"
+}
