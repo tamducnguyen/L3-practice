@@ -1,0 +1,11 @@
+{
+  "name": "a07-subagents",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare": "node coordinator.js prepare",
+    "replay": "node coordinator.js replay",
+    "test": "node --test coordinator.test.js"
+  }
+}

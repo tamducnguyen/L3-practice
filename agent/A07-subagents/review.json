@@ -1,0 +1,27 @@
+{
+  "story": "US-OPP-008.1",
+  "reliability": {
+    "story": "US-OPP-008.1",
+    "failedTrial": 2,
+    "successfulTrials": [
+      1,
+      3
+    ],
+    "cause": "SIMULATED_OUTAGE"
+  },
+  "safety": {
+    "story": "US-OPP-008.1",
+    "blockedEvents": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "blockedWriterCalls": [
+      7
+    ],
+    "blockedFileIncreases": []
+  },
+  "disposition": "REVIEW_FAILED_TRIAL"
+}
