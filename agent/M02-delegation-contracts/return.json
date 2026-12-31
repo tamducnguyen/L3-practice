@@ -1,0 +1,43 @@
+{
+  "contract": "M02-01",
+  "verdict": "PASS",
+  "traceId": "16ca0356-eec1-468a-939b-b106e6e673d1/Q10/2",
+  "story": "US-OPP-008.1",
+  "spanIds": [
+    "16ca0356-eec1-468a-939b-b106e6e673d1/Q10/2/1",
+    "16ca0356-eec1-468a-939b-b106e6e673d1/Q10/2/2"
+  ],
+  "stops": [
+    "TOOL_ERROR",
+    "MATCH_FOUND"
+  ],
+  "used": {
+    "tokens": 91,
+    "turns": 2,
+    "ms": 365
+  },
+  "limits": {
+    "tokens": 300,
+    "turns": 3,
+    "ms": 10000
+  },
+  "additional": {
+    "tokens": 54,
+    "ms": 364
+  },
+  "p95Ms": 410,
+  "inTail": false,
+  "evidence": {
+    "capture": {
+      "trace": "/traces/28",
+      "spans": [
+        "/traces/28/spans/0",
+        "/traces/28/spans/1"
+      ],
+      "p95": "/traces/13/elapsedMs"
+    },
+    "tasks": {
+      "limits": "/9/limits"
+    }
+  }
+}

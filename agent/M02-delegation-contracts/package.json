@@ -1,0 +1,8 @@
+{
+  "name": "m02-delegation-contracts",
+  "private": true,
+  "scripts": {
+    "verify": "node verify.cjs",
+    "test": "node --test verify.test.cjs"
+  }
+}
