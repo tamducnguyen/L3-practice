@@ -1,0 +1,12 @@
+{
+  "name": "t01-tool-schemas",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test host.test.cjs",
+    "demo": "node demo.cjs"
+  },
+  "dependencies": {
+    "ajv": "8.20.0"
+  }
+}

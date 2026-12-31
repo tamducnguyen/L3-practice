@@ -1,0 +1,19 @@
+{
+  "name": "get_report_status",
+  "description": "Look up the saved frontend assessment status for one Operation Portal story in the local S06 snapshot. Use for report checks only. This does not query live ticket status or modify files.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "story_id": {
+        "type": "string",
+        "description": "Full case-sensitive story ID including the US-OPP- prefix. Example: US-OPP-006.2.",
+        "pattern": "^US-OPP-[0-9]{3}(?:\\.[0-9]+)*$",
+        "maxLength": 40
+      }
+    },
+    "required": [
+      "story_id"
+    ],
+    "additionalProperties": false
+  }
+}

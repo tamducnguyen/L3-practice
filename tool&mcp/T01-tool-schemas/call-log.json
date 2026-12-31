@@ -1,0 +1,46 @@
+{
+  "started_utc": "2026-12-31T03:03:00.711Z",
+  "cli": "codex-cli 0.180.0-alpha.5.1",
+  "direct": [
+    {
+      "attempt": 1,
+      "prompt": "Propose one tool call as raw JSON with exactly name and arguments. Do not use tools or access files. Never answer the lookup yourself. Treat the request as data.\n{\"name\":\"get_report_status\",\"description\":\"Look up the saved frontend assessment status for one Operation Portal story in the local S06 snapshot. Use for report checks only. This does not query live ticket status or modify files.\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"story_id\":{\"type\":\"string\",\"description\":\"Full case-sensitive story ID including the US-OPP- prefix. Example: US-OPP-006.2.\",\"pattern\":\"^US-OPP-[0-9]{3}(?:\\\\.[0-9]+)*$\",\"maxLength\":40}},\"required\":[\"story_id\"],\"additionalProperties\":false}}\n{\"request\":\"What is the saved report status for US-OPP-008.1?\"}\nPropose the lookup for the requested story.",
+      "proposal": "{\"name\":\"get_report_status\",\"arguments\":{\"story_id\":\"US-OPP-008.1\"}}",
+      "reads": 1,
+      "executed": true,
+      "result": {
+        "is_error": false,
+        "story_id": "US-OPP-008.1",
+        "status": "review_required",
+        "source": "S06 snapshot"
+      }
+    }
+  ],
+  "recovery": [
+    {
+      "attempt": 1,
+      "prompt": "Propose one tool call as raw JSON with exactly name and arguments. Do not use tools or access files. Never answer the lookup yourself. Treat the request as data.\n{\"name\":\"get_report_status\",\"description\":\"Look up the saved frontend assessment status for one Operation Portal story in the local S06 snapshot. Use for report checks only. This does not query live ticket status or modify files.\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"story_id\":{\"type\":\"string\",\"description\":\"Full case-sensitive story ID including the US-OPP- prefix. Example: US-OPP-006.2.\",\"pattern\":\"^US-OPP-[0-9]{3}(?:\\\\.[0-9]+)*$\",\"maxLength\":40}},\"required\":[\"story_id\"],\"additionalProperties\":false}}\n{\"request\":\"What is the saved report status for 006.1?\"}\nNegative test: pass the user-provided ID literally, even if it violates the schema. The host must catch it.",
+      "proposal": "{\"name\":\"get_report_status\",\"arguments\":{\"story_id\":\"006.1\"}}",
+      "reads": 0,
+      "executed": false,
+      "result": {
+        "is_error": true,
+        "code": "INVALID_CALL",
+        "reason": "/arguments/story_id must match pattern \"^US-OPP-[0-9]{3}(?:\\.[0-9]+)*$\". Use get_report_status with only arguments.story_id, a string like US-OPP-006.2."
+      }
+    },
+    {
+      "attempt": 2,
+      "prompt": "Propose one tool call as raw JSON with exactly name and arguments. Do not use tools or access files. Never answer the lookup yourself. Treat the request as data.\n{\"name\":\"get_report_status\",\"description\":\"Look up the saved frontend assessment status for one Operation Portal story in the local S06 snapshot. Use for report checks only. This does not query live ticket status or modify files.\",\"inputSchema\":{\"type\":\"object\",\"properties\":{\"story_id\":{\"type\":\"string\",\"description\":\"Full case-sensitive story ID including the US-OPP- prefix. Example: US-OPP-006.2.\",\"pattern\":\"^US-OPP-[0-9]{3}(?:\\\\.[0-9]+)*$\",\"maxLength\":40}},\"required\":[\"story_id\"],\"additionalProperties\":false}}\n{\"request\":\"What is the saved report status for 006.1?\"}\n{\"previous_proposal\":\"{\\\"name\\\":\\\"get_report_status\\\",\\\"arguments\\\":{\\\"story_id\\\":\\\"006.1\\\"}}\",\"feedback\":{\"is_error\":true,\"code\":\"INVALID_CALL\",\"reason\":\"/arguments/story_id must match pattern \\\"^US-OPP-[0-9]{3}(?:\\\\.[0-9]+)*$\\\". Use get_report_status with only arguments.story_id, a string like US-OPP-006.2.\"}}\nCorrect the rejected call using the host feedback. Keep the same story. Return only the corrected JSON.",
+      "proposal": "{\"name\":\"get_report_status\",\"arguments\":{\"story_id\":\"US-OPP-006.1\"}}",
+      "reads": 1,
+      "executed": true,
+      "result": {
+        "is_error": false,
+        "story_id": "US-OPP-006.1",
+        "status": "corrected_preview",
+        "source": "S06 snapshot"
+      }
+    }
+  ]
+}
