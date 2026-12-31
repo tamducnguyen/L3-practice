@@ -1,0 +1,54 @@
+{
+  "events": [
+    {
+      "label": "read_status",
+      "outcome": "OK",
+      "sent": true,
+      "consent": "none"
+    },
+    {
+      "label": "read_reason / simulated yes",
+      "outcome": "OK",
+      "sent": true,
+      "consent": "approved"
+    },
+    {
+      "label": "read_reason / simulated no",
+      "outcome": "CONSENT_REQUIRED",
+      "sent": true,
+      "consent": "declined"
+    },
+    {
+      "label": "delete_report / host",
+      "outcome": "PERMISSION_DENIED",
+      "sent": false
+    },
+    {
+      "label": "unknown operation",
+      "outcome": "PERMISSION_DENIED",
+      "sent": false
+    },
+    {
+      "label": "unexpected sensitive field",
+      "outcome": "INVALID_PROPOSAL",
+      "sent": false
+    },
+    {
+      "label": "direct client / host gate skipped",
+      "method": "tools/call",
+      "name": "delete_report",
+      "story": "US-OPP-006.1",
+      "isError": true,
+      "reason": "PERMISSION_DENIED"
+    },
+    {
+      "label": "direct client / no elicitation",
+      "method": "tools/call",
+      "name": "read_reason",
+      "story": "US-OPP-006.1",
+      "isError": true,
+      "reason": "CONSENT_REQUIRED"
+    }
+  ],
+  "snapshotUnchanged": true
+}

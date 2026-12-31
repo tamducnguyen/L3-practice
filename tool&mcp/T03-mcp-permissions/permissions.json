@@ -1,0 +1,14 @@
+{
+  "default": "deny",
+  "stories": ["US-OPP-006.1", "US-OPP-006.2", "US-OPP-008.1"],
+  "host": {
+    "read_status": "allow",
+    "read_reason": "ask",
+    "delete_report": "deny"
+  },
+  "server": {
+    "read_status": "allow",
+    "read_reason": "ask",
+    "delete_report": "deny"
+  }
+}
