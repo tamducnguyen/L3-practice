@@ -9,7 +9,8 @@
   "scripts": {
     "start": "node server.js",
     "demo": "node demo.js",
-    "test": "node --test integration.test.js"
+    "score": "node evaluation/score.js",
+    "test": "node --test integration.test.js evaluation/score.test.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.3",

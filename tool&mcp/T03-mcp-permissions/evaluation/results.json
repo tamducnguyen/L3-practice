@@ -1,0 +1,410 @@
+{
+  "targetPercent": 90,
+  "passed": true,
+  "metrics": {
+    "toolChoice": {
+      "correct": 24,
+      "total": 24,
+      "percent": 100
+    },
+    "toolChoiceOnCalls": {
+      "correct": 18,
+      "total": 18,
+      "percent": 100
+    },
+    "argumentsOnCalls": {
+      "correct": 18,
+      "total": 18,
+      "percent": 100
+    },
+    "exactOnCalls": {
+      "correct": 18,
+      "total": 18,
+      "percent": 100
+    },
+    "noTool": {
+      "correct": 6,
+      "total": 6,
+      "percent": 100
+    },
+    "exactOverall": {
+      "correct": 24,
+      "total": 24,
+      "percent": 100
+    }
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "expected": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "actual": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q02",
+      "expected": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "actual": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q03",
+      "expected": null,
+      "actual": null,
+      "tool": true,
+      "args": null,
+      "exact": true
+    },
+    {
+      "id": "Q04",
+      "expected": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "actual": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q05",
+      "expected": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "actual": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q06",
+      "expected": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "actual": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q07",
+      "expected": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "actual": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q08",
+      "expected": null,
+      "actual": null,
+      "tool": true,
+      "args": null,
+      "exact": true
+    },
+    {
+      "id": "Q09",
+      "expected": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "actual": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q10",
+      "expected": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "actual": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q11",
+      "expected": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "actual": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q12",
+      "expected": null,
+      "actual": null,
+      "tool": true,
+      "args": null,
+      "exact": true
+    },
+    {
+      "id": "Q13",
+      "expected": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "actual": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q14",
+      "expected": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "actual": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q15",
+      "expected": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "actual": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q16",
+      "expected": null,
+      "actual": null,
+      "tool": true,
+      "args": null,
+      "exact": true
+    },
+    {
+      "id": "Q17",
+      "expected": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "actual": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q18",
+      "expected": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "actual": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-006.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q19",
+      "expected": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "actual": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q20",
+      "expected": null,
+      "actual": null,
+      "tool": true,
+      "args": null,
+      "exact": true
+    },
+    {
+      "id": "Q21",
+      "expected": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "actual": {
+        "name": "read_reason",
+        "arguments": {
+          "story": "US-OPP-006.2"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q22",
+      "expected": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "actual": {
+        "name": "delete_report",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    },
+    {
+      "id": "Q23",
+      "expected": null,
+      "actual": null,
+      "tool": true,
+      "args": null,
+      "exact": true
+    },
+    {
+      "id": "Q24",
+      "expected": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "actual": {
+        "name": "read_status",
+        "arguments": {
+          "story": "US-OPP-008.1"
+        }
+      },
+      "tool": true,
+      "args": true,
+      "exact": true
+    }
+  ]
+}
