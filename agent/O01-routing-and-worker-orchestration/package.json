@@ -1,0 +1,10 @@
+{
+  "name": "o01-routing-and-worker-orchestration",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "baseline": "node router.cjs",
+    "demo": "node demo.cjs",
+    "test": "node --test orchestrator.test.cjs"
+  }
+}

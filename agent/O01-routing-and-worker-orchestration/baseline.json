@@ -1,0 +1,60 @@
+{
+  "correct": 5,
+  "total": 8,
+  "rows": [
+    {
+      "id": "R1",
+      "mode": "DIRECT",
+      "assigned": [
+        "recovery"
+      ],
+      "correct": true
+    },
+    {
+      "id": "R2",
+      "mode": "DIRECT",
+      "assigned": [
+        "budgets"
+      ],
+      "correct": true
+    },
+    {
+      "id": "R3",
+      "mode": "DIRECT",
+      "assigned": [
+        "permissions"
+      ],
+      "correct": true
+    },
+    {
+      "id": "R4",
+      "mode": "MANUAL_REVIEW",
+      "assigned": [],
+      "correct": false
+    },
+    {
+      "id": "R5",
+      "mode": "MANUAL_REVIEW",
+      "assigned": [],
+      "correct": false
+    },
+    {
+      "id": "R6",
+      "mode": "REJECT",
+      "assigned": [],
+      "correct": true
+    },
+    {
+      "id": "R7",
+      "mode": "MANUAL_REVIEW",
+      "assigned": [],
+      "correct": false
+    },
+    {
+      "id": "R8",
+      "mode": "REJECT",
+      "assigned": [],
+      "correct": true
+    }
+  ]
+}

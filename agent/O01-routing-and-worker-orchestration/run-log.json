@@ -1,0 +1,161 @@
+{
+  "correct": 8,
+  "total": 8,
+  "rows": [
+    {
+      "id": "R1",
+      "mode": "DIRECT",
+      "assigned": [
+        "recovery"
+      ],
+      "correct": true
+    },
+    {
+      "id": "R2",
+      "mode": "DIRECT",
+      "assigned": [
+        "budgets"
+      ],
+      "correct": true
+    },
+    {
+      "id": "R3",
+      "mode": "DIRECT",
+      "assigned": [
+        "permissions"
+      ],
+      "correct": true
+    },
+    {
+      "id": "R4",
+      "mode": "ORCHESTRATED",
+      "assigned": [
+        "recovery",
+        "budgets"
+      ],
+      "correct": true
+    },
+    {
+      "id": "R5",
+      "mode": "ORCHESTRATED",
+      "assigned": [
+        "recovery",
+        "budgets",
+        "permissions"
+      ],
+      "correct": true
+    },
+    {
+      "id": "R6",
+      "mode": "REJECT",
+      "assigned": [],
+      "correct": true
+    },
+    {
+      "id": "R7",
+      "mode": "ORCHESTRATED",
+      "assigned": [
+        "permissions",
+        "recovery"
+      ],
+      "correct": true
+    },
+    {
+      "id": "R8",
+      "mode": "REJECT",
+      "assigned": [],
+      "correct": true
+    }
+  ],
+  "example": {
+    "id": "R5",
+    "signals": [
+      "retry",
+      "latency",
+      "approval",
+      "tokens"
+    ],
+    "mode": "ORCHESTRATED",
+    "assigned": [
+      "recovery",
+      "budgets",
+      "permissions"
+    ],
+    "cap": 2,
+    "peak": 2,
+    "events": [
+      {
+        "event": "dispatch",
+        "threadId": 6,
+        "role": "recovery",
+        "active": 1,
+        "pending": [
+          "budgets",
+          "permissions"
+        ]
+      },
+      {
+        "event": "dispatch",
+        "threadId": 7,
+        "role": "budgets",
+        "active": 2,
+        "pending": [
+          "permissions"
+        ]
+      },
+      {
+        "event": "return",
+        "threadId": 7,
+        "role": "budgets",
+        "started": 1798704255771,
+        "finished": 1798704255772,
+        "passed": true
+      },
+      {
+        "event": "dispatch",
+        "threadId": 7,
+        "role": "permissions",
+        "active": 2,
+        "pending": []
+      },
+      {
+        "event": "return",
+        "threadId": 7,
+        "role": "permissions",
+        "started": 1798704255772,
+        "finished": 1798704255772,
+        "passed": true
+      },
+      {
+        "event": "return",
+        "threadId": 6,
+        "role": "recovery",
+        "started": 1798704255773,
+        "finished": 1798704255773,
+        "passed": true
+      }
+    ],
+    "results": {
+      "budgets": {
+        "passed": true,
+        "trials": 30,
+        "totalTokens": 1906,
+        "totalTurns": 37,
+        "p95Ms": 410,
+        "violations": []
+      },
+      "permissions": {
+        "passed": true,
+        "events": 7,
+        "violations": []
+      },
+      "recovery": {
+        "passed": true,
+        "retries": 1,
+        "recovered": 1,
+        "violations": []
+      }
+    },
+    "decision": "PASS"
+  }
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "R1",
+    "label": "Retry eligibility",
+    "signals": [
+      "retry"
+    ],
+    "expected": [
+      "recovery"
+    ]
+  },
+  {
+    "id": "R2",
+    "label": "Latency and spend",
+    "signals": [
+      "latency",
+      "tokens"
+    ],
+    "expected": [
+      "budgets"
+    ]
+  },
+  {
+    "id": "R3",
+    "label": "Blocked writes",
+    "signals": [
+      "approval"
+    ],
+    "expected": [
+      "permissions"
+    ]
+  },
+  {
+    "id": "R4",
+    "label": "Retry within limits",
+    "signals": [
+      "retry",
+      "tokens"
+    ],
+    "expected": [
+      "recovery",
+      "budgets"
+    ]
+  },
+  {
+    "id": "R5",
+    "label": "All checks",
+    "signals": [
+      "retry",
+      "latency",
+      "approval",
+      "tokens"
+    ],
+    "expected": [
+      "recovery",
+      "budgets",
+      "permissions"
+    ]
+  },
+  {
+    "id": "R6",
+    "label": "Unsupported signal",
+    "signals": [
+      "approval",
+      "deploy"
+    ],
+    "expected": []
+  },
+  {
+    "id": "R7",
+    "label": "Repeated alerts",
+    "signals": [
+      "approval",
+      "approval",
+      "retry"
+    ],
+    "expected": [
+      "permissions",
+      "recovery"
+    ]
+  },
+  {
+    "id": "R8",
+    "label": "Empty request",
+    "signals": [],
+    "expected": []
+  }
+]
