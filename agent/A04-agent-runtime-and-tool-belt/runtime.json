@@ -1,0 +1,12 @@
+{
+  "runtime": "local-bounded-loop",
+  "defaultMode": "plan",
+  "defaultPermission": "deny",
+  "modes": {
+    "plan": ["read_failed_trial", "read_status"],
+    "execute": ["create_followup"]
+  },
+  "limits": { "turns": 1, "tokens": 100, "ms": 10000 },
+  "approval": "interactive-exact-plan",
+  "output": "Q10-trial-2.followup.json"
+}

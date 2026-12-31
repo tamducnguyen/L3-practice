@@ -1,0 +1,74 @@
+{
+  "environment": "temporary directory, simulated consent, real MCP reads",
+  "events": [
+    {
+      "mode": "plan",
+      "outcome": "PREVIEW",
+      "preview": {
+        "tool": "create_followup",
+        "output": "Q10-trial-2.followup.json",
+        "body": {
+          "id": "Q10",
+          "trial": 2,
+          "story": "US-OPP-008.1",
+          "previous": "TOOL_ERROR",
+          "evidenceHash": "3bda117a4091f03e3c077d16946c930f9cf8c4e27a459387a9ec9bcad464cc41",
+          "observed": "review_required",
+          "action": "Request human review"
+        },
+        "planId": "d370b31ea9fc443ebc70d27931e4deb18131aa8b5b2259fbc71610ae7df3f6ea"
+      },
+      "tools": [
+        "read_failed_trial",
+        "read_status"
+      ],
+      "files": []
+    },
+    {
+      "label": "Stale ID",
+      "mode": "execute",
+      "prompted": false,
+      "outcome": "STALE_PLAN",
+      "files": []
+    },
+    {
+      "label": "Declined",
+      "mode": "execute",
+      "prompted": true,
+      "outcome": "APPROVAL_REQUIRED",
+      "files": []
+    },
+    {
+      "label": "Approved",
+      "mode": "execute",
+      "prompted": true,
+      "outcome": "CREATED",
+      "files": [
+        "Q10-trial-2.followup.json"
+      ]
+    },
+    {
+      "label": "Duplicate",
+      "mode": "execute",
+      "prompted": true,
+      "outcome": "ALREADY_EXISTS",
+      "files": [
+        "Q10-trial-2.followup.json"
+      ]
+    }
+  ],
+  "savedFile": {
+    "tool": "create_followup",
+    "output": "Q10-trial-2.followup.json",
+    "body": {
+      "id": "Q10",
+      "trial": 2,
+      "story": "US-OPP-008.1",
+      "previous": "TOOL_ERROR",
+      "evidenceHash": "3bda117a4091f03e3c077d16946c930f9cf8c4e27a459387a9ec9bcad464cc41",
+      "observed": "review_required",
+      "action": "Request human review"
+    },
+    "planId": "d370b31ea9fc443ebc70d27931e4deb18131aa8b5b2259fbc71610ae7df3f6ea"
+  }
+}
