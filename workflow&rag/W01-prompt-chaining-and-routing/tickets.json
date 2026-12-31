@@ -1,0 +1,14 @@
+[
+  {
+    "id": "QA-01",
+    "text": "A member has already collected the daily reward. The member reopens the reward card. The app must show \"Already collected\" and disable the claim button."
+  },
+  {
+    "id": "QA-02",
+    "text": "A claim exists for reward R7. The client repeats POST /rewards/R7/claim. The API must return HTTP 409 without creating another claim."
+  },
+  {
+    "id": "QA-03",
+    "text": "The reward experience feels wrong. Please improve it."
+  }
+]

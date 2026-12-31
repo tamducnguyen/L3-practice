@@ -1,0 +1,6 @@
+{
+  "name": "w01-ticket-workflow",
+  "private": true,
+  "type": "module",
+  "scripts": { "live": "node live.js", "demo": "node replay.js", "test": "node --test workflow.test.js" }
+}
