@@ -1,0 +1,331 @@
+[
+  {
+    "scenario": "lost-two-replies",
+    "limits": {
+      "calls": 6,
+      "tokens": 240,
+      "ms": 10000
+    },
+    "mcpReads": 4,
+    "simulatedLostReplies": 2,
+    "result": {
+      "status": "COMPLETE",
+      "reason": "DONE",
+      "results": [
+        {
+          "story": "US-OPP-008.1",
+          "status": "review_required"
+        },
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        }
+      ],
+      "pending": [],
+      "calls": 4,
+      "tokens": 109,
+      "elapsedMs": 340,
+      "events": [
+        {
+          "story": "US-OPP-008.1",
+          "attempt": 1,
+          "call": 1,
+          "atMs": 7,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "OK",
+          "replyCost": 17
+        },
+        {
+          "story": "US-OPP-006.2",
+          "attempt": 1,
+          "call": 2,
+          "atMs": 16,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "ECONNRESET",
+          "retryable": true,
+          "backoffMs": 100
+        },
+        {
+          "story": "US-OPP-006.2",
+          "attempt": 2,
+          "call": 3,
+          "atMs": 132,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "ECONNRESET",
+          "retryable": true,
+          "backoffMs": 200
+        },
+        {
+          "story": "US-OPP-006.2",
+          "attempt": 3,
+          "call": 4,
+          "atMs": 338,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "OK",
+          "replyCost": 16
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "persistent-reset",
+    "limits": {
+      "calls": 6,
+      "tokens": 240,
+      "ms": 10000
+    },
+    "mcpReads": 4,
+    "simulatedLostReplies": 3,
+    "result": {
+      "status": "PARTIAL",
+      "reason": "RETRY_LIMIT",
+      "results": [
+        {
+          "story": "US-OPP-008.1",
+          "status": "review_required"
+        }
+      ],
+      "pending": [
+        "US-OPP-006.2"
+      ],
+      "calls": 4,
+      "tokens": 93,
+      "elapsedMs": 330,
+      "events": [
+        {
+          "story": "US-OPP-008.1",
+          "attempt": 1,
+          "call": 1,
+          "atMs": 1,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "OK",
+          "replyCost": 17
+        },
+        {
+          "story": "US-OPP-006.2",
+          "attempt": 1,
+          "call": 2,
+          "atMs": 4,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "ECONNRESET",
+          "retryable": true,
+          "backoffMs": 100
+        },
+        {
+          "story": "US-OPP-006.2",
+          "attempt": 2,
+          "call": 3,
+          "atMs": 123,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "ECONNRESET",
+          "retryable": true,
+          "backoffMs": 200
+        },
+        {
+          "story": "US-OPP-006.2",
+          "attempt": 3,
+          "call": 4,
+          "atMs": 327,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "ECONNRESET",
+          "retryable": true
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "call-budget",
+    "limits": {
+      "calls": 2,
+      "tokens": 240,
+      "ms": 10000
+    },
+    "mcpReads": 2,
+    "simulatedLostReplies": 1,
+    "result": {
+      "status": "PARTIAL",
+      "reason": "CALL_BUDGET",
+      "results": [
+        {
+          "story": "US-OPP-008.1",
+          "status": "review_required"
+        }
+      ],
+      "pending": [
+        "US-OPP-006.2"
+      ],
+      "calls": 2,
+      "tokens": 55,
+      "elapsedMs": 5,
+      "events": [
+        {
+          "story": "US-OPP-008.1",
+          "attempt": 1,
+          "call": 1,
+          "atMs": 1,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "OK",
+          "replyCost": 17
+        },
+        {
+          "story": "US-OPP-006.2",
+          "attempt": 1,
+          "call": 2,
+          "atMs": 4,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "ECONNRESET",
+          "retryable": true
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "token-budget",
+    "limits": {
+      "calls": 6,
+      "tokens": 60,
+      "ms": 10000
+    },
+    "mcpReads": 1,
+    "simulatedLostReplies": 0,
+    "result": {
+      "status": "PARTIAL",
+      "reason": "TOKEN_BUDGET",
+      "results": [
+        {
+          "story": "US-OPP-008.1",
+          "status": "review_required"
+        }
+      ],
+      "pending": [
+        "US-OPP-006.2"
+      ],
+      "calls": 1,
+      "tokens": 36,
+      "elapsedMs": 2,
+      "events": [
+        {
+          "story": "US-OPP-008.1",
+          "attempt": 1,
+          "call": 1,
+          "atMs": 1,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "OK",
+          "replyCost": 17
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "permission-denied",
+    "limits": {
+      "calls": 6,
+      "tokens": 240,
+      "ms": 10000
+    },
+    "mcpReads": 1,
+    "simulatedLostReplies": 0,
+    "result": {
+      "status": "PARTIAL",
+      "reason": "PERMISSION_DENIED",
+      "results": [
+        {
+          "story": "US-OPP-008.1",
+          "status": "review_required"
+        }
+      ],
+      "pending": [
+        "US-OPP-006.2"
+      ],
+      "calls": 2,
+      "tokens": 55,
+      "elapsedMs": 2,
+      "events": [
+        {
+          "story": "US-OPP-008.1",
+          "attempt": 1,
+          "call": 1,
+          "atMs": 1,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "OK",
+          "replyCost": 17
+        },
+        {
+          "story": "US-OPP-006.2",
+          "attempt": 1,
+          "call": 2,
+          "atMs": 2,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "PERMISSION_DENIED",
+          "retryable": false
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "time-budget",
+    "limits": {
+      "calls": 6,
+      "tokens": 240,
+      "ms": 80
+    },
+    "mcpReads": 0,
+    "simulatedLostReplies": 0,
+    "result": {
+      "status": "STOPPED",
+      "reason": "TIME_BUDGET",
+      "results": [],
+      "pending": [
+        "US-OPP-008.1",
+        "US-OPP-006.2"
+      ],
+      "calls": 1,
+      "tokens": 19,
+      "elapsedMs": 83,
+      "events": [
+        {
+          "story": "US-OPP-008.1",
+          "attempt": 1,
+          "call": 1,
+          "atMs": 1,
+          "cost": 19,
+          "reserve": 18,
+          "outcome": "TIME_BUDGET"
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "write-request",
+    "limits": {
+      "calls": 6,
+      "tokens": 240,
+      "ms": 10000
+    },
+    "mcpReads": 0,
+    "simulatedLostReplies": 0,
+    "result": {
+      "status": "STOPPED",
+      "reason": "POLICY_DENIED",
+      "results": [],
+      "pending": [],
+      "calls": 0,
+      "tokens": 0,
+      "elapsedMs": 1,
+      "events": []
+    }
+  }
+]

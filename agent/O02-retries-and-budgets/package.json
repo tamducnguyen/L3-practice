@@ -1,0 +1,6 @@
+{
+  "name": "o02-retries-and-budgets",
+  "private": true,
+  "type": "module",
+  "scripts": { "demo": "node demo.js", "test": "node --test retry.test.js" }
+}
