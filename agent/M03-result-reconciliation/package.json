@@ -1,0 +1,9 @@
+{
+  "name": "m03-result-reconciliation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test reconcile.test.js ../A08-observability-and-failure-modes/monitor.test.js ../M01-agent-multiplexing/recovery.test.cjs ../M01-agent-multiplexing/budgets.test.cjs ../M01-agent-multiplexing/audit.test.cjs ../M02-delegation-contracts/verify.test.cjs",
+    "verify": "node reconcile.js"
+  }
+}

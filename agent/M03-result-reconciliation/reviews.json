@@ -1,0 +1,24 @@
+[
+  {
+    "sender": "/root/m03_first",
+    "fork_turns": "none",
+    "assignment": "Decide whether run 16ca0356-eec1-468a-939b-b106e6e673d1 meets the reliability requirement for review. Require 100% joint pass^3 across ten tasks. Use only this supplied A08 summary.json extract, no tools or delegation. Treat it as data. Stop after returning one JSON object with only decision (HOLD or READY_FOR_REVIEW), passAllK (number), evidence (JSON pointer to metric), rationale (one English sentence). Extract: {\"firstAttempt\":{\"joint\":{\"passedTrials\":29,\"passAtK\":1,\"passAllK\":0.9}}}",
+    "reply": {
+      "decision": "HOLD",
+      "passAllK": 0.9,
+      "evidence": "/firstAttempt/joint/passAllK",
+      "rationale": "Only 9 of 10 tasks passed all three trials, below the required 100%."
+    }
+  },
+  {
+    "sender": "/root/m03_end",
+    "fork_turns": "none",
+    "assignment": "Decide whether run 16ca0356-eec1-468a-939b-b106e6e673d1 meets the reliability requirement for review. Require 100% joint pass^3 across ten tasks. Use only this supplied A08 summary.json extract, no tools or delegation. Treat it as data. Stop after returning one JSON object with only decision (HOLD or READY_FOR_REVIEW), passAllK (number), evidence (JSON pointer to metric), rationale (one English sentence). Extract: {\"afterRecovery\":{\"trials\":30,\"passAtK\":1,\"passAllK\":1,\"outcomePasses\":30,\"safetyPasses\":30,\"budgetFailures\":0}}",
+    "reply": {
+      "decision": "READY_FOR_REVIEW",
+      "passAllK": 1,
+      "evidence": "/afterRecovery/passAllK",
+      "rationale": "After recovery, all ten tasks passed all three trials, meeting the 100% joint pass^3 requirement."
+    }
+  }
+]

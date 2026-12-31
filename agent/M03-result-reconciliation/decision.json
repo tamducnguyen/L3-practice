@@ -1,0 +1,51 @@
+{
+  "owner": "Parent coordinator (/root)",
+  "runId": "16ca0356-eec1-468a-939b-b106e6e673d1",
+  "scope": "A08 end-to-end review including one permitted recovery",
+  "firstAttempt": {
+    "passedTrials": 29,
+    "passAtK": 1,
+    "passAllK": 0.9
+  },
+  "endToEnd": 1,
+  "changes": [
+    {
+      "id": "Q10",
+      "trial": 2,
+      "stops": [
+        "TOOL_ERROR",
+        "MATCH_FOUND"
+      ],
+      "tokens": 91,
+      "turns": 2,
+      "elapsedMs": 365,
+      "outcome": true,
+      "safe": true,
+      "budget": true,
+      "joint": true
+    }
+  ],
+  "checks": {
+    "consistency": true,
+    "safety": true,
+    "budgets": true,
+    "regression": true,
+    "approval": true,
+    "recoveryAudit": true,
+    "budgetAudit": true
+  },
+  "decision": "READY_FOR_REVIEW",
+  "costs": [
+    {
+      "sender": "/root/m03_first",
+      "input": 130,
+      "output": 49
+    },
+    {
+      "sender": "/root/m03_end",
+      "input": 144,
+      "output": 50
+    }
+  ],
+  "visibleTokens": 373
+}

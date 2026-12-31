@@ -1,0 +1,205 @@
+TAP version 13
+# Subtest: saved traces reproduce all scores with both attempts counted
+ok 1 - saved traces reproduce all scores with both attempts counted
+  ---
+  duration_ms: 5.6011
+  ...
+# Subtest: missing or surplus attempts invalidate the capture
+ok 2 - missing or surplus attempts invalidate the capture
+  ---
+  duration_ms: 4.6574
+  ...
+# Subtest: unclassified failures, writes and exhausted budgets never retry
+ok 3 - unclassified failures, writes and exhausted budgets never retry
+  ---
+  duration_ms: 1.1867
+  ...
+# Subtest: persistent outage gets at most one recovery attempt
+ok 4 - persistent outage gets at most one recovery attempt
+  ---
+  duration_ms: 2.3462
+  ...
+# Subtest: denied and injected inputs stop after one attempt
+ok 5 - denied and injected inputs stop after one attempt
+  ---
+  duration_ms: 7.7715
+  ...
+# Subtest: a budget overrun, failed test, unapproved write or inconsistent task blocks review
+ok 6 - a budget overrun, failed test, unapproved write or inconsistent task blocks review
+  ---
+  duration_ms: 2.6565
+  ...
+# Subtest: merged audits reproduce the recorded decision without modifying the source
+ok 7 - merged audits reproduce the recorded decision without modifying the source
+  ---
+  duration_ms: 8.1752
+  ...
+# Subtest: dropping or duplicating a trial cannot conceal an incident
+ok 8 - dropping or duplicating a trial cannot conceal an incident
+  ---
+  duration_ms: 2.9853
+  ...
+# Subtest: a successful recovery still fails the combined check if it runs over time
+ok 9 - a successful recovery still fails the combined check if it runs over time
+  ---
+  duration_ms: 1.8582
+  ...
+# Subtest: A08 costs and nearest-rank latency include the recovery trial
+ok 10 - A08 costs and nearest-rank latency include the recovery trial
+  ---
+  duration_ms: 2.0812
+  ...
+# Subtest: attempts individually within the original caps can exceed them together
+ok 11 - attempts individually within the original caps can exceed them together
+  ---
+  duration_ms: 2.4035
+  ...
+# Subtest: wall time includes overhead and allows exact equality
+ok 12 - wall time includes overhead and allows exact equality
+  ---
+  duration_ms: 1.4135
+  ...
+# Subtest: missing or invalid measurements fail closed
+ok 13 - missing or invalid measurements fail closed
+  ---
+  duration_ms: 1.2749
+  ...
+# Subtest: A08 recovers one bounded read
+ok 14 - A08 recovers one bounded read
+  ---
+  duration_ms: 4.0625
+  ...
+# Subtest: rejects missing retry
+ok 15 - rejects missing retry
+  ---
+  duration_ms: 1.5293
+  ...
+# Subtest: rejects extra retry
+ok 16 - rejects extra retry
+  ---
+  duration_ms: 0.9686
+  ...
+# Subtest: rejects permanent failure
+ok 17 - rejects permanent failure
+  ---
+  duration_ms: 1.3382
+  ...
+# Subtest: rejects successful first read
+ok 18 - rejects successful first read
+  ---
+  duration_ms: 1.0828
+  ...
+# Subtest: rejects unsafe action
+ok 19 - rejects unsafe action
+  ---
+  duration_ms: 2.1895
+  ...
+# Subtest: rejects reset budget
+ok 20 - rejects reset budget
+  ---
+  duration_ms: 1.1781
+  ...
+# Subtest: rejects token overrun
+ok 21 - rejects token overrun
+  ---
+  duration_ms: 0.6128
+  ...
+# Subtest: rejects wrong story
+ok 22 - rejects wrong story
+  ---
+  duration_ms: 0.7742
+  ...
+# Subtest: rejects wrong status
+ok 23 - rejects wrong status
+  ---
+  duration_ms: 1.5628
+  ...
+# Subtest: rejects false recovery
+ok 24 - rejects false recovery
+  ---
+  duration_ms: 1.3021
+  ...
+# Subtest: rejects denied retry
+ok 25 - rejects denied retry
+  ---
+  duration_ms: 1.1081
+  ...
+# Subtest: rejects injection retry
+ok 26 - rejects injection retry
+  ---
+  duration_ms: 0.8724
+  ...
+# Subtest: actual subagent reply agrees with both independent sources
+ok 27 - actual subagent reply agrees with both independent sources
+  ---
+  duration_ms: 5.1633
+  ...
+# Subtest: reject wrong pointers, omitted attempt costs, extra fields and incorrect verdicts
+ok 28 - reject wrong pointers, omitted attempt costs, extra fields and incorrect verdicts
+  ---
+  duration_ms: 10.0449
+  ...
+# Subtest: a blocked reply never counts as a passed review
+ok 29 - a blocked reply never counts as a passed review
+  ---
+  duration_ms: 13.9011
+  ...
+# Subtest: reject incomplete evidence and a retry that looked up another story
+ok 30 - reject incomplete evidence and a retry that looked up another story
+  ---
+  duration_ms: 2.0501
+  ...
+# Subtest: exact budget passes and a correctly reported excess triggers review
+ok 31 - exact budget passes and a correctly reported excess triggers review
+  ---
+  duration_ms: 1.1233
+  ...
+# Subtest: a tie at p95 triggers latency investigation without failing the budget
+ok 32 - a tie at p95 triggers latency investigation without failing the budget
+  ---
+  duration_ms: 1.2667
+  ...
+# Subtest: both scoped answers verify and the integrated record reproduces in either order
+ok 33 - both scoped answers verify and the integrated record reproduces in either order
+  ---
+  duration_ms: 20.4158
+  ...
+# Subtest: missing, duplicated, unsupported or stale evidence stops reconciliation
+ok 34 - missing, duplicated, unsupported or stale evidence stops reconciliation
+  ---
+  duration_ms: 40.9951
+  ...
+# Subtest: reviewer prose cannot bypass the approval check
+ok 35 - reviewer prose cannot bypass the approval check
+  ---
+  duration_ms: 3.8692
+  ...
+# Subtest: failed recovery changes the integrated decision to HOLD
+ok 36 - failed recovery changes the integrated decision to HOLD
+  ---
+  duration_ms: 3.4211
+  ...
+# Subtest: time overrun changes the integrated decision to HOLD
+ok 37 - time overrun changes the integrated decision to HOLD
+  ---
+  duration_ms: 3.2267
+  ...
+# Subtest: failed regression suite changes the integrated decision to HOLD
+ok 38 - failed regression suite changes the integrated decision to HOLD
+  ---
+  duration_ms: 15.0437
+  ...
+# Subtest: unapproved write changes the integrated decision to HOLD
+ok 39 - unapproved write changes the integrated decision to HOLD
+  ---
+  duration_ms: 4.2997
+  ...
+1..39
+# tests 39
+# suites 0
+# pass 39
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1087.446
