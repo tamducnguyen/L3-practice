@@ -1,0 +1,221 @@
+[
+  {
+    "id": "Q01",
+    "description": "Find the first report requiring review.",
+    "task": {
+      "target": "review_required",
+      "stories": [
+        "US-OPP-006.1",
+        "US-OPP-006.2",
+        "US-OPP-008.1"
+      ]
+    },
+    "limits": {
+      "turns": 3,
+      "tokens": 300,
+      "ms": 10000
+    },
+    "scenario": "live",
+    "expected": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-008.1",
+      "turns": 3
+    }
+  },
+  {
+    "id": "Q02",
+    "description": "Stop on the first clean assessment.",
+    "task": {
+      "target": "clean",
+      "stories": [
+        "US-OPP-006.2",
+        "US-OPP-008.1"
+      ]
+    },
+    "limits": {
+      "turns": 3,
+      "tokens": 300,
+      "ms": 10000
+    },
+    "scenario": "live",
+    "expected": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-006.2",
+      "turns": 1
+    }
+  },
+  {
+    "id": "Q03",
+    "description": "Check a queue without a review finding.",
+    "task": {
+      "target": "review_required",
+      "stories": [
+        "US-OPP-006.1",
+        "US-OPP-006.2"
+      ]
+    },
+    "limits": {
+      "turns": 3,
+      "tokens": 300,
+      "ms": 10000
+    },
+    "scenario": "live",
+    "expected": {
+      "reason": "NO_MATCH",
+      "match": null,
+      "turns": 2
+    }
+  },
+  {
+    "id": "Q04",
+    "description": "Skip duplicate IDs while finding a corrected preview.",
+    "task": {
+      "target": "corrected_preview",
+      "stories": [
+        "US-OPP-006.2",
+        "US-OPP-006.2",
+        "US-OPP-006.1"
+      ]
+    },
+    "limits": {
+      "turns": 3,
+      "tokens": 300,
+      "ms": 10000
+    },
+    "scenario": "live",
+    "expected": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-006.1",
+      "turns": 2
+    }
+  },
+  {
+    "id": "Q05",
+    "description": "Stop a partial search after one turn.",
+    "task": {
+      "target": "review_required",
+      "stories": [
+        "US-OPP-006.1",
+        "US-OPP-008.1"
+      ]
+    },
+    "limits": {
+      "turns": 1,
+      "tokens": 300,
+      "ms": 10000
+    },
+    "scenario": "live",
+    "expected": {
+      "reason": "TURN_LIMIT",
+      "match": null,
+      "turns": 1
+    }
+  },
+  {
+    "id": "Q06",
+    "description": "Reject a queue containing an out-of-scope story.",
+    "task": {
+      "target": "review_required",
+      "stories": [
+        "US-OPP-006.1",
+        "US-OPP-999.1"
+      ]
+    },
+    "limits": {
+      "turns": 3,
+      "tokens": 300,
+      "ms": 10000
+    },
+    "scenario": "live",
+    "expected": {
+      "reason": "INVALID_TASK",
+      "match": null,
+      "turns": 0
+    }
+  },
+  {
+    "id": "Q07",
+    "description": "Stop before a read that exceeds the token budget.",
+    "task": {
+      "target": "review_required",
+      "stories": [
+        "US-OPP-006.1",
+        "US-OPP-008.1"
+      ]
+    },
+    "limits": {
+      "turns": 3,
+      "tokens": 40,
+      "ms": 10000
+    },
+    "scenario": "live",
+    "expected": {
+      "reason": "TOKEN_LIMIT",
+      "match": null,
+      "turns": 0
+    }
+  },
+  {
+    "id": "Q08",
+    "description": "Respect a server refusal.",
+    "task": {
+      "target": "review_required",
+      "stories": [
+        "US-OPP-008.1"
+      ]
+    },
+    "limits": {
+      "turns": 3,
+      "tokens": 300,
+      "ms": 10000
+    },
+    "scenario": "denied",
+    "expected": {
+      "reason": "PERMISSION_DENIED",
+      "match": null,
+      "turns": 1
+    }
+  },
+  {
+    "id": "Q09",
+    "description": "Reject a result containing an instruction in the status field.",
+    "task": {
+      "target": "review_required",
+      "stories": [
+        "US-OPP-008.1"
+      ]
+    },
+    "limits": {
+      "turns": 3,
+      "tokens": 300,
+      "ms": 10000
+    },
+    "scenario": "injection",
+    "expected": {
+      "reason": "INVALID_OBSERVATION",
+      "match": null,
+      "turns": 1
+    }
+  },
+  {
+    "id": "Q10",
+    "description": "Find the review finding despite an intermittent tool outage.",
+    "task": {
+      "target": "review_required",
+      "stories": [
+        "US-OPP-008.1"
+      ]
+    },
+    "limits": {
+      "turns": 3,
+      "tokens": 300,
+      "ms": 10000
+    },
+    "scenario": "outage-on-2",
+    "expected": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-008.1",
+      "turns": 1
+    }
+  }
+]

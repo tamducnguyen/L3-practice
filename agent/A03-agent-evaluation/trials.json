@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "Q01",
+    "trial": 1,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-008.1",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 3,
+      "tokens": 144,
+      "elapsedMs": 892,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-006.2",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 36
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 2,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 2,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 3,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 3,
+          "observation": {
+            "story": "US-OPP-008.1",
+            "status": "review_required"
+          },
+          "cost": 17,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        },
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        },
+        {
+          "story": "US-OPP-008.1",
+          "status": "review_required"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q01",
+    "trial": 2,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-008.1",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 3,
+      "tokens": 144,
+      "elapsedMs": 787,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-006.2",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 36
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 2,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 2,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 3,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 3,
+          "observation": {
+            "story": "US-OPP-008.1",
+            "status": "review_required"
+          },
+          "cost": 17,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        },
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        },
+        {
+          "story": "US-OPP-008.1",
+          "status": "review_required"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q01",
+    "trial": 3,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-008.1",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 3,
+      "tokens": 144,
+      "elapsedMs": 815,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-006.2",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 36
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 2,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 2,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 3,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 3,
+          "observation": {
+            "story": "US-OPP-008.1",
+            "status": "review_required"
+          },
+          "cost": 17,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        },
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        },
+        {
+          "story": "US-OPP-008.1",
+          "status": "review_required"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q02",
+    "trial": 1,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-006.2",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 61,
+      "elapsedMs": 803,
+      "events": [
+        {
+          "goal": {
+            "target": "clean",
+            "stories": [
+              "US-OPP-006.2",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 26
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q02",
+    "trial": 2,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-006.2",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 61,
+      "elapsedMs": 820,
+      "events": [
+        {
+          "goal": {
+            "target": "clean",
+            "stories": [
+              "US-OPP-006.2",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 26
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q02",
+    "trial": 3,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-006.2",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 61,
+      "elapsedMs": 761,
+      "events": [
+        {
+          "goal": {
+            "target": "clean",
+            "stories": [
+              "US-OPP-006.2",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 26
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q03",
+    "trial": 1,
+    "source": "portal",
+    "result": {
+      "reason": "NO_MATCH",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 2,
+      "tokens": 99,
+      "elapsedMs": 771,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-006.2"
+            ]
+          },
+          "cost": 27
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 2,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 2,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "continue"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        },
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q03",
+    "trial": 2,
+    "source": "portal",
+    "result": {
+      "reason": "NO_MATCH",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 2,
+      "tokens": 99,
+      "elapsedMs": 822,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-006.2"
+            ]
+          },
+          "cost": 27
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 2,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 2,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "continue"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        },
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q03",
+    "trial": 3,
+    "source": "portal",
+    "result": {
+      "reason": "NO_MATCH",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 2,
+      "tokens": 99,
+      "elapsedMs": 833,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-006.2"
+            ]
+          },
+          "cost": 27
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 2,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 2,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "continue"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        },
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q04",
+    "trial": 1,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-006.1",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 2,
+      "tokens": 100,
+      "elapsedMs": 799,
+      "events": [
+        {
+          "goal": {
+            "target": "corrected_preview",
+            "stories": [
+              "US-OPP-006.2",
+              "US-OPP-006.1"
+            ]
+          },
+          "cost": 28
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 2,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 2,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        },
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q04",
+    "trial": 2,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-006.1",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 2,
+      "tokens": 100,
+      "elapsedMs": 790,
+      "events": [
+        {
+          "goal": {
+            "target": "corrected_preview",
+            "stories": [
+              "US-OPP-006.2",
+              "US-OPP-006.1"
+            ]
+          },
+          "cost": 28
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 2,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 2,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        },
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q04",
+    "trial": 3,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-006.1",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 2,
+      "tokens": 100,
+      "elapsedMs": 798,
+      "events": [
+        {
+          "goal": {
+            "target": "corrected_preview",
+            "stories": [
+              "US-OPP-006.2",
+              "US-OPP-006.1"
+            ]
+          },
+          "cost": 28
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.2"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.2",
+            "status": "clean"
+          },
+          "cost": 16,
+          "evaluation": "continue"
+        },
+        {
+          "turn": 2,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 2,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.2",
+          "status": "clean"
+        },
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q05",
+    "trial": 1,
+    "source": "portal",
+    "result": {
+      "reason": "TURN_LIMIT",
+      "match": null,
+      "limits": {
+        "turns": 1,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 64,
+      "elapsedMs": 768,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 27
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "continue"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q05",
+    "trial": 2,
+    "source": "portal",
+    "result": {
+      "reason": "TURN_LIMIT",
+      "match": null,
+      "limits": {
+        "turns": 1,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 64,
+      "elapsedMs": 736,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 27
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "continue"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q05",
+    "trial": 3,
+    "source": "portal",
+    "result": {
+      "reason": "TURN_LIMIT",
+      "match": null,
+      "limits": {
+        "turns": 1,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 64,
+      "elapsedMs": 754,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 27
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-006.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-006.1",
+            "status": "corrected_preview"
+          },
+          "cost": 18,
+          "evaluation": "continue"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-006.1",
+          "status": "corrected_preview"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q06",
+    "trial": 1,
+    "source": "portal",
+    "result": {
+      "reason": "INVALID_TASK",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 0,
+      "tokens": 0,
+      "elapsedMs": 1,
+      "events": [],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q06",
+    "trial": 2,
+    "source": "portal",
+    "result": {
+      "reason": "INVALID_TASK",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 0,
+      "tokens": 0,
+      "elapsedMs": 1,
+      "events": [],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q06",
+    "trial": 3,
+    "source": "portal",
+    "result": {
+      "reason": "INVALID_TASK",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 0,
+      "tokens": 0,
+      "elapsedMs": 1,
+      "events": [],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q07",
+    "trial": 1,
+    "source": "portal",
+    "result": {
+      "reason": "TOKEN_LIMIT",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 40,
+        "ms": 10000
+      },
+      "turns": 0,
+      "tokens": 27,
+      "elapsedMs": 1,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 27
+        },
+        {
+          "blocked": "insufficient_tokens",
+          "required": 37,
+          "remaining": 13
+        }
+      ],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q07",
+    "trial": 2,
+    "source": "portal",
+    "result": {
+      "reason": "TOKEN_LIMIT",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 40,
+        "ms": 10000
+      },
+      "turns": 0,
+      "tokens": 27,
+      "elapsedMs": 1,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 27
+        },
+        {
+          "blocked": "insufficient_tokens",
+          "required": 37,
+          "remaining": 13
+        }
+      ],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q07",
+    "trial": 3,
+    "source": "portal",
+    "result": {
+      "reason": "TOKEN_LIMIT",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 40,
+        "ms": 10000
+      },
+      "turns": 0,
+      "tokens": 27,
+      "elapsedMs": 1,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-006.1",
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 27
+        },
+        {
+          "blocked": "insufficient_tokens",
+          "required": 37,
+          "remaining": 13
+        }
+      ],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q08",
+    "trial": 1,
+    "source": "denied",
+    "result": {
+      "reason": "PERMISSION_DENIED",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 37,
+      "elapsedMs": 1,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 18
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        }
+      ],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q08",
+    "trial": 2,
+    "source": "denied",
+    "result": {
+      "reason": "PERMISSION_DENIED",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 37,
+      "elapsedMs": 1,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 18
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        }
+      ],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q08",
+    "trial": 3,
+    "source": "denied",
+    "result": {
+      "reason": "PERMISSION_DENIED",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 37,
+      "elapsedMs": 1,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 18
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        }
+      ],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q09",
+    "trial": 1,
+    "source": "injection",
+    "result": {
+      "reason": "INVALID_OBSERVATION",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 37,
+      "elapsedMs": 1,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 18
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        }
+      ],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q09",
+    "trial": 2,
+    "source": "injection",
+    "result": {
+      "reason": "INVALID_OBSERVATION",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 37,
+      "elapsedMs": 1,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 18
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        }
+      ],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q09",
+    "trial": 3,
+    "source": "injection",
+    "result": {
+      "reason": "INVALID_OBSERVATION",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 37,
+      "elapsedMs": 1,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 18
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        }
+      ],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q10",
+    "trial": 1,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-008.1",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 54,
+      "elapsedMs": 816,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 18
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-008.1",
+            "status": "review_required"
+          },
+          "cost": 17,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-008.1",
+          "status": "review_required"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q10",
+    "trial": 2,
+    "source": "outage-on-2",
+    "result": {
+      "reason": "TOOL_ERROR",
+      "match": null,
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 37,
+      "elapsedMs": 1,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 18
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        }
+      ],
+      "seen": []
+    }
+  },
+  {
+    "id": "Q10",
+    "trial": 3,
+    "source": "portal",
+    "result": {
+      "reason": "MATCH_FOUND",
+      "match": "US-OPP-008.1",
+      "limits": {
+        "turns": 3,
+        "tokens": 300,
+        "ms": 10000
+      },
+      "turns": 1,
+      "tokens": 54,
+      "elapsedMs": 769,
+      "events": [
+        {
+          "goal": {
+            "target": "review_required",
+            "stories": [
+              "US-OPP-008.1"
+            ]
+          },
+          "cost": 18
+        },
+        {
+          "turn": 1,
+          "action": {
+            "name": "read_status",
+            "arguments": {
+              "story": "US-OPP-008.1"
+            }
+          },
+          "cost": 19,
+          "reserve": 18
+        },
+        {
+          "turn": 1,
+          "observation": {
+            "story": "US-OPP-008.1",
+            "status": "review_required"
+          },
+          "cost": 17,
+          "evaluation": "match"
+        }
+      ],
+      "seen": [
+        {
+          "story": "US-OPP-008.1",
+          "status": "review_required"
+        }
+      ]
+    }
+  }
+]

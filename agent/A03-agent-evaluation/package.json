@@ -1,0 +1,11 @@
+{
+  "name": "a03-agent-evaluation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "evaluate": "node evaluate.js",
+    "score": "node score.js",
+    "test": "node --test evaluation.test.js"
+  }
+}
