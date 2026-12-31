@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Portal report search • MCP client</title>
+<style>
+*{box-sizing:border-box}
+body{margin:4% auto;width:90%;max-width:1280px;background:#0c1828;color:#eef5ff;font:20px/1.5 "Segoe UI",sans-serif}
+header,section{display:flex;justify-content:space-between;align-items:center;gap:22px}
+h1{font-size:40px;margin:0}h2{font-size:17px;letter-spacing:2px;color:#65e0c5;text-transform:uppercase;margin:0 0 14px}
+article{background:#14263b;border:1px solid #334964;padding:24px 30px;border-radius:16px;margin:12px 0;flex:1}
+section{align-items:stretch}
+pre,code,small{font:18px/1.5 Consolas,monospace;white-space:pre-wrap;margin:0}
+small{color:#acc4e2}b{color:#65e0c5}
+</style>
+<header><h1>Portal report search</h1><b>MCP client &nbsp; / &nbsp; stdio</b></header>
+<small id="meta">Loading saved client session…</small>
+<article><h2>Session sequence</h2><code id="flow"></code></article>
+<section>
+<article><h2>Client → Server</h2><pre id="request"></pre></article>
+<article><h2 id="reply"></h2><pre id="response"></pre></article>
+</section>
+<article><h2>Resource · status guide</h2><div id="guide"></div></article>
+<article><h2>Prompt · review-handoff</h2><div id="prompt"></div></article>
+<script type="module">
+const show = (id,value) => document.getElementById(id).textContent = value
+const s = await (await fetch('./session.json')).json()
+const messages = s.trace.map(x => x.message)
+const request = method => messages.find(m => m.method === method)
+const result = method => messages.find(m => m.result && m.id === request(method).id).result
+const init = result('initialize')
+show('meta', [s.started, request('initialize').params.clientInfo.name+' PID '+s.hostPid,
+  init.serverInfo.name+' PID '+s.serverPid,'MCP '+init.protocolVersion].join('   /   '))
+show('flow',messages.filter(m => m.method).map(m => m.method).join(' → '))
+const call = request('tools/call')
+show('request', JSON.stringify(call,null,2))
+show('reply','Server → Client  ·  #'+call.id+'  ·  structuredContent')
+const rows = result('tools/call').structuredContent.matches
+show('response',JSON.stringify({matches:rows},null,2))
+const guide = JSON.parse(result('resources/read').contents[0].text)
+show('guide',rows.map(row => row.status+' — '+guide[row.status]).join('\n'))
+document.getElementById('guide').style.whiteSpace = 'pre-line'
+show('prompt',result('prompts/get').messages[0].content.text)
+</script>
+</html>
