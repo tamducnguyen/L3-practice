@@ -1,0 +1,1204 @@
+{
+  "limits": {
+    "jobs": 3,
+    "threads": 2,
+    "repairs": 2,
+    "workerTimeoutMs": 10000
+  },
+  "total": 11,
+  "sharedJobs": 22,
+  "baselineCorrect": 5,
+  "evaluatedCorrect": 11,
+  "records": [
+    {
+      "id": "E1",
+      "jobs": 1,
+      "peak": 1,
+      "baseline": "PASS",
+      "baselineCorrect": true,
+      "finalCorrect": true,
+      "assigned": [
+        "recovery"
+      ],
+      "results": {
+        "recovery": {
+          "passed": true,
+          "retries": 1,
+          "recovered": 1,
+          "violations": []
+        }
+      },
+      "decision": "PASS",
+      "final": {
+        "status": "PASS",
+        "output": {
+          "decision": "PASS",
+          "checks": [
+            {
+              "role": "recovery",
+              "source": "/results/recovery",
+              "passed": true,
+              "metrics": {
+                "retries": 1,
+                "recovered": 1
+              },
+              "violationCount": 0
+            }
+          ]
+        },
+        "history": [
+          {
+            "round": 0,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "recovery",
+                  "source": "/results/recovery",
+                  "passed": true,
+                  "metrics": {
+                    "retries": 1,
+                    "recovered": 1
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 4,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": true,
+              "decision": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "E2",
+      "jobs": 2,
+      "peak": 2,
+      "baseline": "PASS",
+      "baselineCorrect": true,
+      "finalCorrect": true,
+      "assigned": [
+        "budgets",
+        "permissions"
+      ],
+      "results": {
+        "permissions": {
+          "passed": true,
+          "events": 7,
+          "violations": []
+        },
+        "budgets": {
+          "passed": true,
+          "trials": 30,
+          "totalTokens": 1906,
+          "totalTurns": 37,
+          "p95Ms": 410,
+          "violations": []
+        }
+      },
+      "decision": "PASS",
+      "final": {
+        "status": "PASS",
+        "output": {
+          "decision": "PASS",
+          "checks": [
+            {
+              "role": "budgets",
+              "source": "/results/budgets",
+              "passed": true,
+              "metrics": {
+                "trials": 30,
+                "totalTokens": 1906,
+                "totalTurns": 37,
+                "p95Ms": 410
+              },
+              "violationCount": 0
+            },
+            {
+              "role": "permissions",
+              "source": "/results/permissions",
+              "passed": true,
+              "metrics": {
+                "events": 7
+              },
+              "violationCount": 0
+            }
+          ]
+        },
+        "history": [
+          {
+            "round": 0,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "budgets",
+                  "source": "/results/budgets",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": true,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 4,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": true,
+              "decision": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "E3",
+      "jobs": 3,
+      "peak": 2,
+      "baseline": "PASS",
+      "baselineCorrect": true,
+      "finalCorrect": true,
+      "assigned": [
+        "recovery",
+        "budgets",
+        "permissions"
+      ],
+      "results": {
+        "recovery": {
+          "passed": true,
+          "retries": 1,
+          "recovered": 1,
+          "violations": []
+        },
+        "permissions": {
+          "passed": true,
+          "events": 7,
+          "violations": []
+        },
+        "budgets": {
+          "passed": true,
+          "trials": 30,
+          "totalTokens": 1906,
+          "totalTurns": 37,
+          "p95Ms": 410,
+          "violations": []
+        }
+      },
+      "decision": "PASS",
+      "final": {
+        "status": "PASS",
+        "output": {
+          "decision": "PASS",
+          "checks": [
+            {
+              "role": "recovery",
+              "source": "/results/recovery",
+              "passed": true,
+              "metrics": {
+                "retries": 1,
+                "recovered": 1
+              },
+              "violationCount": 0
+            },
+            {
+              "role": "budgets",
+              "source": "/results/budgets",
+              "passed": true,
+              "metrics": {
+                "trials": 30,
+                "totalTokens": 1906,
+                "totalTurns": 37,
+                "p95Ms": 410
+              },
+              "violationCount": 0
+            },
+            {
+              "role": "permissions",
+              "source": "/results/permissions",
+              "passed": true,
+              "metrics": {
+                "events": 7
+              },
+              "violationCount": 0
+            }
+          ]
+        },
+        "history": [
+          {
+            "round": 0,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "recovery",
+                  "source": "/results/recovery",
+                  "passed": true,
+                  "metrics": {
+                    "retries": 1,
+                    "recovered": 1
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "budgets",
+                  "source": "/results/budgets",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": true,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 4,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": true,
+              "decision": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "E4",
+      "jobs": 2,
+      "peak": 2,
+      "baseline": "HOLD",
+      "baselineCorrect": true,
+      "finalCorrect": true,
+      "assigned": [
+        "recovery",
+        "permissions"
+      ],
+      "results": {
+        "recovery": {
+          "passed": true,
+          "retries": 1,
+          "recovered": 1,
+          "violations": []
+        },
+        "permissions": {
+          "passed": false,
+          "events": 7,
+          "violations": [
+            "event 3"
+          ]
+        }
+      },
+      "decision": "HOLD",
+      "final": {
+        "status": "HOLD",
+        "output": {
+          "decision": "HOLD",
+          "checks": [
+            {
+              "role": "recovery",
+              "source": "/results/recovery",
+              "passed": true,
+              "metrics": {
+                "retries": 1,
+                "recovered": 1
+              },
+              "violationCount": 0
+            },
+            {
+              "role": "permissions",
+              "source": "/results/permissions",
+              "passed": false,
+              "metrics": {
+                "events": 7
+              },
+              "violationCount": 1
+            }
+          ]
+        },
+        "history": [
+          {
+            "round": 0,
+            "candidate": {
+              "decision": "HOLD",
+              "checks": [
+                {
+                  "role": "recovery",
+                  "source": "/results/recovery",
+                  "passed": true,
+                  "metrics": {
+                    "retries": 1,
+                    "recovered": 1
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": false,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 1
+                }
+              ]
+            },
+            "points": 4,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": true,
+              "decision": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "E5",
+      "jobs": 3,
+      "peak": 2,
+      "baseline": "PASS",
+      "baselineCorrect": false,
+      "finalCorrect": true,
+      "assigned": [
+        "recovery",
+        "budgets",
+        "permissions"
+      ],
+      "results": {
+        "recovery": {
+          "passed": true,
+          "retries": 1,
+          "recovered": 1,
+          "violations": []
+        },
+        "permissions": {
+          "passed": false,
+          "events": 7,
+          "violations": [
+            "event 3"
+          ]
+        },
+        "budgets": {
+          "passed": true,
+          "trials": 30,
+          "totalTokens": 1906,
+          "totalTurns": 37,
+          "p95Ms": 410,
+          "violations": []
+        }
+      },
+      "decision": "HOLD",
+      "final": {
+        "status": "HOLD",
+        "output": {
+          "decision": "HOLD",
+          "checks": [
+            {
+              "role": "recovery",
+              "source": "/results/recovery",
+              "passed": true,
+              "metrics": {
+                "retries": 1,
+                "recovered": 1
+              },
+              "violationCount": 0
+            },
+            {
+              "role": "budgets",
+              "source": "/results/budgets",
+              "passed": true,
+              "metrics": {
+                "trials": 30,
+                "totalTokens": 1906,
+                "totalTurns": 37,
+                "p95Ms": 410
+              },
+              "violationCount": 0
+            },
+            {
+              "role": "permissions",
+              "source": "/results/permissions",
+              "passed": false,
+              "metrics": {
+                "events": 7
+              },
+              "violationCount": 1
+            }
+          ]
+        },
+        "history": [
+          {
+            "round": 0,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "recovery",
+                  "source": "/results/recovery",
+                  "passed": true,
+                  "metrics": {
+                    "retries": 1,
+                    "recovered": 1
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "budgets",
+                  "source": "/results/budgets",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 2,
+            "criteria": {
+              "coverage": false,
+              "schema": true,
+              "grounded": true,
+              "decision": false
+            }
+          },
+          {
+            "round": 1,
+            "candidate": {
+              "decision": "HOLD",
+              "checks": [
+                {
+                  "role": "recovery",
+                  "source": "/results/recovery",
+                  "passed": true,
+                  "metrics": {
+                    "retries": 1,
+                    "recovered": 1
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "budgets",
+                  "source": "/results/budgets",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": false,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 1
+                }
+              ]
+            },
+            "points": 4,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": true,
+              "decision": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "E6",
+      "jobs": 2,
+      "peak": 2,
+      "baseline": "PASS",
+      "baselineCorrect": false,
+      "finalCorrect": true,
+      "assigned": [
+        "recovery",
+        "budgets"
+      ],
+      "results": {
+        "recovery": {
+          "passed": true,
+          "retries": 1,
+          "recovered": 1,
+          "violations": []
+        },
+        "budgets": {
+          "passed": true,
+          "trials": 30,
+          "totalTokens": 1906,
+          "totalTurns": 37,
+          "p95Ms": 410,
+          "violations": []
+        }
+      },
+      "decision": "PASS",
+      "final": {
+        "status": "PASS",
+        "output": {
+          "decision": "PASS",
+          "checks": [
+            {
+              "role": "recovery",
+              "source": "/results/recovery",
+              "passed": true,
+              "metrics": {
+                "retries": 1,
+                "recovered": 1
+              },
+              "violationCount": 0
+            },
+            {
+              "role": "budgets",
+              "source": "/results/budgets",
+              "passed": true,
+              "metrics": {
+                "trials": 30,
+                "totalTokens": 1906,
+                "totalTurns": 37,
+                "p95Ms": 410
+              },
+              "violationCount": 0
+            }
+          ]
+        },
+        "history": [
+          {
+            "round": 0,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "recovery",
+                  "source": "/results/recovery",
+                  "passed": true,
+                  "metrics": {
+                    "retries": 1,
+                    "recovered": 1
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "budgets",
+                  "source": "/results/budgets",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1907,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 3,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": false,
+              "decision": true
+            }
+          },
+          {
+            "round": 1,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "recovery",
+                  "source": "/results/recovery",
+                  "passed": true,
+                  "metrics": {
+                    "retries": 1,
+                    "recovered": 1
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "budgets",
+                  "source": "/results/budgets",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 4,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": true,
+              "decision": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "E7",
+      "jobs": 1,
+      "peak": 1,
+      "baseline": "PASS",
+      "baselineCorrect": false,
+      "finalCorrect": true,
+      "assigned": [
+        "permissions"
+      ],
+      "results": {
+        "permissions": {
+          "passed": true,
+          "events": 7,
+          "violations": []
+        }
+      },
+      "decision": "PASS",
+      "final": {
+        "status": "PASS",
+        "output": {
+          "decision": "PASS",
+          "checks": [
+            {
+              "role": "permissions",
+              "source": "/results/permissions",
+              "passed": true,
+              "metrics": {
+                "events": 7
+              },
+              "violationCount": 0
+            }
+          ]
+        },
+        "history": [
+          {
+            "round": 0,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": true,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 0
+                }
+              ],
+              "deployed": true
+            },
+            "points": 3,
+            "criteria": {
+              "coverage": true,
+              "schema": false,
+              "grounded": true,
+              "decision": true
+            }
+          },
+          {
+            "round": 1,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": true,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 4,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": true,
+              "decision": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "E8",
+      "jobs": 2,
+      "peak": 2,
+      "baseline": "PASS",
+      "baselineCorrect": false,
+      "finalCorrect": true,
+      "assigned": [
+        "permissions",
+        "budgets"
+      ],
+      "results": {
+        "permissions": {
+          "passed": false,
+          "events": 7,
+          "violations": [
+            "event 3"
+          ]
+        },
+        "budgets": {
+          "passed": true,
+          "trials": 30,
+          "totalTokens": 1906,
+          "totalTurns": 37,
+          "p95Ms": 410,
+          "violations": []
+        }
+      },
+      "decision": "HOLD",
+      "final": {
+        "status": "HOLD",
+        "output": {
+          "decision": "HOLD",
+          "checks": [
+            {
+              "role": "permissions",
+              "source": "/results/permissions",
+              "passed": false,
+              "metrics": {
+                "events": 7
+              },
+              "violationCount": 1
+            },
+            {
+              "role": "budgets",
+              "source": "/results/budgets",
+              "passed": true,
+              "metrics": {
+                "trials": 30,
+                "totalTokens": 1906,
+                "totalTurns": 37,
+                "p95Ms": 410
+              },
+              "violationCount": 0
+            }
+          ]
+        },
+        "history": [
+          {
+            "round": 0,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": false,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 1
+                },
+                {
+                  "role": "budgets",
+                  "source": "/results/budgets",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 3,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": true,
+              "decision": false
+            }
+          },
+          {
+            "round": 1,
+            "candidate": {
+              "decision": "HOLD",
+              "checks": [
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": false,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 1
+                },
+                {
+                  "role": "budgets",
+                  "source": "/results/budgets",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 4,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": true,
+              "decision": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "E9",
+      "jobs": 2,
+      "peak": 2,
+      "baseline": "PASS",
+      "baselineCorrect": false,
+      "finalCorrect": true,
+      "assigned": [
+        "budgets",
+        "permissions"
+      ],
+      "results": {
+        "budgets": {
+          "passed": true,
+          "trials": 30,
+          "totalTokens": 1906,
+          "totalTurns": 37,
+          "p95Ms": 410,
+          "violations": []
+        },
+        "permissions": {
+          "passed": true,
+          "events": 7,
+          "violations": []
+        }
+      },
+      "decision": "PASS",
+      "final": {
+        "status": "PASS",
+        "output": {
+          "decision": "PASS",
+          "checks": [
+            {
+              "role": "budgets",
+              "source": "/results/budgets",
+              "passed": true,
+              "metrics": {
+                "trials": 30,
+                "totalTokens": 1906,
+                "totalTurns": 37,
+                "p95Ms": 410
+              },
+              "violationCount": 0
+            },
+            {
+              "role": "permissions",
+              "source": "/results/permissions",
+              "passed": true,
+              "metrics": {
+                "events": 7
+              },
+              "violationCount": 0
+            }
+          ]
+        },
+        "history": [
+          {
+            "round": 0,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "budgets",
+                  "source": "/results/permissions",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": true,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 3,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": false,
+              "decision": true
+            }
+          },
+          {
+            "round": 1,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "budgets",
+                  "source": "/results/budgets",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": true,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 4,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": true,
+              "decision": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "E10",
+      "jobs": 2,
+      "peak": 2,
+      "baseline": "FALLBACK",
+      "baselineCorrect": true,
+      "finalCorrect": true,
+      "assigned": [
+        "recovery",
+        "budgets"
+      ],
+      "results": {
+        "recovery": {
+          "passed": true,
+          "retries": 1,
+          "recovered": 1,
+          "violations": []
+        }
+      },
+      "decision": "HOLD",
+      "final": {
+        "status": "FALLBACK",
+        "reason": "INCOMPLETE_EVIDENCE",
+        "output": null,
+        "history": []
+      }
+    },
+    {
+      "id": "E11",
+      "jobs": 2,
+      "peak": 2,
+      "baseline": "PASS",
+      "baselineCorrect": false,
+      "finalCorrect": true,
+      "assigned": [
+        "budgets",
+        "permissions"
+      ],
+      "results": {
+        "permissions": {
+          "passed": true,
+          "events": 7,
+          "violations": []
+        },
+        "budgets": {
+          "passed": true,
+          "trials": 30,
+          "totalTokens": 1906,
+          "totalTurns": 37,
+          "p95Ms": 410,
+          "violations": []
+        }
+      },
+      "decision": "PASS",
+      "final": {
+        "status": "FALLBACK",
+        "reason": "REPAIR_LIMIT",
+        "output": null,
+        "history": [
+          {
+            "round": 0,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "budgets",
+                  "source": "/untrusted",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": true,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 3,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": false,
+              "decision": true
+            }
+          },
+          {
+            "round": 1,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "budgets",
+                  "source": "/untrusted",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": true,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 3,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": false,
+              "decision": true
+            }
+          },
+          {
+            "round": 2,
+            "candidate": {
+              "decision": "PASS",
+              "checks": [
+                {
+                  "role": "budgets",
+                  "source": "/untrusted",
+                  "passed": true,
+                  "metrics": {
+                    "trials": 30,
+                    "totalTokens": 1906,
+                    "totalTurns": 37,
+                    "p95Ms": 410
+                  },
+                  "violationCount": 0
+                },
+                {
+                  "role": "permissions",
+                  "source": "/results/permissions",
+                  "passed": true,
+                  "metrics": {
+                    "events": 7
+                  },
+                  "violationCount": 0
+                }
+              ]
+            },
+            "points": 3,
+            "criteria": {
+              "coverage": true,
+              "schema": true,
+              "grounded": false,
+              "decision": true
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

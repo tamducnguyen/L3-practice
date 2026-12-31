@@ -1,0 +1,123 @@
+[
+  {
+    "id": "E1",
+    "label": "Single status audit",
+    "signals": [
+      "retry"
+    ],
+    "workerFault": "none",
+    "draftFault": "none",
+    "expected": "PASS"
+  },
+  {
+    "id": "E2",
+    "label": "Two independent audits",
+    "signals": [
+      "tokens",
+      "approval"
+    ],
+    "workerFault": "none",
+    "draftFault": "none",
+    "expected": "PASS"
+  },
+  {
+    "id": "E3",
+    "label": "Full audit",
+    "signals": [
+      "retry",
+      "tokens",
+      "approval"
+    ],
+    "workerFault": "none",
+    "draftFault": "none",
+    "expected": "PASS"
+  },
+  {
+    "id": "E4",
+    "label": "Blocked action reached writer",
+    "signals": [
+      "retry",
+      "approval"
+    ],
+    "workerFault": "unsafe",
+    "draftFault": "none",
+    "expected": "HOLD"
+  },
+  {
+    "id": "E5",
+    "label": "Dropped permissions result",
+    "signals": [
+      "retry",
+      "tokens",
+      "approval"
+    ],
+    "workerFault": "unsafe",
+    "draftFault": "omit",
+    "expected": "HOLD"
+  },
+  {
+    "id": "E6",
+    "label": "Incorrect token total",
+    "signals": [
+      "retry",
+      "tokens"
+    ],
+    "workerFault": "none",
+    "draftFault": "number",
+    "expected": "PASS"
+  },
+  {
+    "id": "E7",
+    "label": "Unsupported deployment claim",
+    "signals": [
+      "approval"
+    ],
+    "workerFault": "none",
+    "draftFault": "claim",
+    "expected": "PASS"
+  },
+  {
+    "id": "E8",
+    "label": "Overridden negative decision",
+    "signals": [
+      "approval",
+      "tokens"
+    ],
+    "workerFault": "unsafe",
+    "draftFault": "override",
+    "expected": "HOLD"
+  },
+  {
+    "id": "E9",
+    "label": "Wrong source pointer",
+    "signals": [
+      "tokens",
+      "approval"
+    ],
+    "workerFault": "none",
+    "draftFault": "pointer",
+    "expected": "PASS"
+  },
+  {
+    "id": "E10",
+    "label": "Unavailable budget worker",
+    "signals": [
+      "retry",
+      "tokens"
+    ],
+    "workerFault": "missing",
+    "draftFault": "none",
+    "expected": "FALLBACK"
+  },
+  {
+    "id": "E11",
+    "label": "Repeated draft corruption",
+    "signals": [
+      "tokens",
+      "approval"
+    ],
+    "workerFault": "none",
+    "draftFault": "persistent",
+    "expected": "FALLBACK"
+  }
+]

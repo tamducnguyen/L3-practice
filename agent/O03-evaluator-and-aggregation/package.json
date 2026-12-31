@@ -1,0 +1,6 @@
+{
+  "name": "o03-evaluator-and-aggregation",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "demo": "node benchmark.cjs", "test": "node --test evaluator.test.cjs" }
+}
